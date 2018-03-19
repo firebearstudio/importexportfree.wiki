@@ -1,0 +1,1072 @@
+<div class="ft-bpost">
+<header><h1 class="ft-ptitle entry-title">Improved Import / Export Magento 2 Extension Manual</h1></header>
+<div class="ft-bmeta"><span class="ft-time"><time class="updated" datetime="2017-02-24T01:00:43+00:00">February 24, 2017</time></span> - <span class="ft-categories"><a href="https://firebearstudio.com/blog/category/magento-2" rel="category tag">Magento 2</a>, <a href="https://firebearstudio.com/blog/category/manuals" rel="category tag">Our extensions</a> </span>
+</div>
+
+<div class="ft-boxct">
+<section class="ft-entry">
+<p><b><a href="https://firebearstudio.com/the-improved-import.html"><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/PostIcon300x300.png" alt="" class="aligncenter size-full wp-image-18051" width="300" height="300" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/PostIcon300x300.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/PostIcon300x300-150x150.png 150w" sizes="(max-width: 300px) 100vw, 300px"></a></b></p>
+<h1 style="text-align: center;"><strong>Manual for<br>
+Improved Import / Export extension for Magento 2</strong></h1>
+<p><span><a href="https://firebearstudio.com/the-improved-import.html" target="_blank" rel="noopener">Improved Import and Export extension</a> allows importing csv/xml/txt files with products data and product images to Magento 2. The files can be imported from a remote FTP / SFTP server, Dropbox, direct URL of a source CSV file, and starting from 2.1.1 version Google Sheets (</span><a href="https://firebearstudio.com/blog/magento-2-google-sheet-import.html" target="_blank" rel="noopener"><span>Read about Google Sheet Master Table</span></a><span>). In addition, the extension offers a dedicated category import from CSV files, import of attribute values and new attributes on the fly, import job scheduling with cron jobs , and other.</span></p>
+<p><span>Besides, you get advanced export capabilities, including order export and export jobs, with attribute and table field mapping.</span></p>
+<p>Complete features list of Improved Import/Export Magento 2 Extension features:<span id="more-6681"></span></p>
+<ol>
+<li><span>Import csv/xml/txt files from a remote FTP / SFTP server, Dropbox, direct URL or Google Sheets;</span></li>
+<li><span>Import product images from a remote FTP / SFTP server, Dropbox or via a direct URL;</span></li>
+<li><span>Dedicated category import from a CSV file for selected categories (default M2 store allows importing categories only together with assigned products);</span></li>
+<li><span>Creation of new product attributes on the fly during import process;</span></li>
+<li><span>Creation of new attribute values on the fly: if attribute values don’t exist in Magento 2 database, they are created during the import process;</span></li>
+<li><strong>Full support of Google Sheets</strong><span> – paste links and import directly from the sheets;</span></li>
+<li><strong>Tier price import with product</strong><b>s</b><span> – imports both products and tier prices from a single file;</span></li>
+<li><strong>Configurable products can be created on the fly</strong><span> – specify SKU of parent product for a simple product and configurable will be created automatically;</span></li>
+<li><span>Asynchronous import and export process for data heavy tables – now you can easily import and export data heavy tables from your bowser;</span></li>
+<li><span>Cron jobs for any kind of import (products , categories, customers, stock, &nbsp;attributes, etc.) – flexible and extremely powerful feature of Magento 2 Enterprise Edition is now available for Community Edition!</span></li>
+<li><span>Full support for configurable products: files can be placed locally or imported from a remote URL source;</span></li>
+<li><span>Fields mapping (in Magento 1.x style!) – you can map Magento 2 product attributes to any custom CSV column in your file! Fully flexible and powerful way to import custom data structures to Magento!</span></li>
+<li><strong>Support for XML &amp; TXT</strong> <span>file formats</span><b>;</b></li>
+<li><span>Export jobs with mapping functionality;</span></li>
+<li><span>Run import / export jobs from admin;</span></li>
+<li><span>Extended debugging functionality;</span></li>
+<li><span>Order export with invoices, credit memos, and other docs;</span></li>
+<li><span>Magento 1 preset for import jobs;</span></li>
+<li><span>Hardcoded / default values during mapping;</span></li>
+<li><span>File validation; </span></li>
+<li><span>Inline Edit Mode for cron in a grid; </span></li>
+<li><span>Attributes based export filtering; </span></li>
+<li><span>Sample files in the extension pack and manual;</span></li>
+<li><span>Direct CSV upload;</span></li>
+<li><span>Unzip / untar archives automatically;</span></li>
+<li><span>History with logs.</span></li>
+</ol>
+<p><strong><a href="https://firebearstudio.com/improved-import-export-magento2-roadmap/" target="_blank" rel="noopener">Improved Import Export Magento 2 Roadmap</a></strong><span style="font-weight: 400;"> – vote for the most exciting features and we will implement them first. Leave your suggestions in the comments and we will add them to the poll.</span></p>
+<h2 style="text-align: center;"><strong><a href="https://firebearstudio.com/the-improved-import.html" class="aff-link" target="_blank" rel="noopener">Buy Improved Import Magento 2 Extension</a></strong></h2>
+<h2 style="text-align: center;"><strong><a href="//firebearstudio.com/improved-import.html" target="_blank" title="Improved Import Magento Extension" rel="noopener">Improved Import Magento 1 Extension</a></strong></h2>
+<h2 style="text-align: center;"><a href="https://firebearstudio.com/blog/firebear-import-export-extension-faq.html" target="_blank" rel="noopener">Firebear Import Export Extension FAQ</a></h2>
+<p style="text-align: center;"><b><strong>We provide professional installation services for our Magento 2 extensions – get your extension installed and configured right after the purchase!</strong></b></p>
+<ol>
+<li><a href="#Installation"><strong>Installation</strong></a>
+<ol>
+<li><a href="#Getting Dropbox API">Getting Dropbox API</a></li>
+</ol>
+</li>
+<li><a href="#Standard Magento 2 import"><strong>Standard Magento 2 import</strong></a></li>
+<li><a href="#Extension Configuration"><strong>Extension Configuration</strong></a></li>
+<li><a href="#Import and Export Job grids"><strong>Import and Export Job grids</strong></a></li>
+<li><a href="#Add new Import Job"><strong>Add new Import Job</strong></a>
+<ol>
+<li><a href="#General settings">General settings</a><strong><br>
+</strong></li>
+<li><a href="#Import settings">Import settings</a></li>
+<li><a href="#Import behavior">Import behavior</a></li>
+<li><a href="#Import source">Import source</a></li>
+<li><a href="#Map attributes">Map attributes</a></li>
+<li><a href="#Configurable product import">Custom logic for creation of configurable products</a></li>
+</ol>
+</li>
+<li><a href="#Running the Job"><strong>Running the Job</strong></a></li>
+<li><a href="#Job history"><strong>Job history</strong></a></li>
+<li><a href="#Add new Export Job"><strong>Add new Export Job</strong></a>
+<ol>
+<li><a href="#General settings export">General settings</a></li>
+<li><a href="#Export settings">Export settings</a></li>
+<li><a href="#Export behavior">Export behavior</a></li>
+<li><a href="#Export source">Export source</a></li>
+<li><a href="#Map attributes export">Map attributes</a></li>
+<li><a href="#Filters export">Filters</a></li>
+</ol>
+</li>
+<li><a href="#CLI"><strong>Run jobs via CLI</strong></a></li>
+<li><a href="#Use cases"><strong>Use cases and specific features</strong></a>
+<ol>
+<li><a href="#Use cases">Magento 2 Google Sheet import</a></li>
+<li><a href="#Tier Price import">Tier Price import</a></li>
+<li><a href="#Categories import">Categories import</a></li>
+<li><a href="#Product attribute import">Product attribute import</a>
+<ol>
+<li><a href="#Composing new attribute">Composing new attribute</a></li>
+<li><a href="#Attribute value reference table">Attribute value reference table</a></li>
+</ol>
+</li>
+<li><a href="#Configurable product import">Configurable product import</a>
+<ol>
+<li><a href="#By the same attribute">By the same attribute</a></li>
+<li><a href="#By the part of the line">By the part of the line</a></li>
+<li><a href="#By the number of characters">By the number of characters</a></li>
+</ol>
+</li>
+<li><a href="#Downloadable product import">Downloadable product import</a></li>
+<li><a href="#CSV file samples">CSV file samples</a></li>
+</ol>
+</li>
+<li><a href="#Upcoming features"><strong>Upcoming features</strong></a></li>
+</ol>
+<p>&nbsp;</p>
+<p><span>Before we begin, check a</span> brief illustration of the extension features:</p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/improved_mport_export_magento_2_.png" alt="" class="aligncenter wp-image-17195" width="1009" height="758" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/improved_mport_export_magento_2_.png 1200w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/improved_mport_export_magento_2_-300x225.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/improved_mport_export_magento_2_-768x576.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/improved_mport_export_magento_2_-1024x768.png 1024w" sizes="(max-width: 1009px) 100vw, 1009px"><br>
+<a name="Installation"></a></p>
+<h1>Installation</h1>
+<p>1. Backup your web directory and Magento 2 store database;</p>
+<p>2. Download Improved Import&nbsp;installation package;</p>
+<p>3.&nbsp;Copy files to /app/code/Firebear/ImportExport/ folder&nbsp;<strong>(create it if not exist!)</strong></p>
+<p>4. Navigate to your store root folder in the SSH console of your server:</p>
+<p><strong>cd path_to_the_store_root_folder</strong></p>
+<p>run:</p>
+<link rel="stylesheet" type="text/css" href="https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/themes/github/github.css">
+<div id="crayon-5ab040e9e8f68707466740" class="crayon-syntax crayon-theme-github crayon-font-monaco crayon-os-mac print-yes notranslate" data-settings=" minimize scroll-mouseover" style="margin: 5px auto; float: none; clear: none; font-size: 12px !important; line-height: 15px !important; height: auto;">
+<div class="crayon-toolbar" data-settings=" mouseover overlay hide delay" style="font-size: 12px !important; height: 18px !important; line-height: 18px !important; margin-top: -19px; display: none; z-index: 4;"><span class="crayon-title"></span>
+<div class="crayon-tools" style="font-size: 12px !important;height: 18px !important; line-height: 18px !important;"><div class="crayon-button crayon-nums-button crayon-pressed" title="Toggle Line Numbers"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-plain-button" title="Toggle Plain Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-wrap-button" title="Toggle Line Wrap"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-expand-button" title="Expand Code" style="display: none;"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-copy-button" title="Copy"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-popup-button" title="Open Code In New Window"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div></div></div>
+<div class="crayon-info" style="min-height: 16.8px !important; line-height: 16.8px !important;"></div>
+<div class="crayon-plain-wrap"><textarea wrap="soft" class="crayon-plain print-no" data-settings="dblclick" readonly="" style="tab-size: 4; font-size: 12px !important; line-height: 15px !important; z-index: 0; opacity: 0; overflow: hidden;">php -f bin/magento module:enable Firebear_ImportExport</textarea></div>
+<div class="crayon-main" style="position: relative; z-index: 1; overflow: hidden;">
+<table class="crayon-table" style="">
+<tbody><tr class="crayon-row">
+<td class="crayon-nums " data-settings="show">
+<div class="crayon-nums-content" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-num" data-line="crayon-5ab040e9e8f68707466740-1">1</div></div>
+</td>
+<td class="crayon-code"><div class="crayon-pre" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-line" id="crayon-5ab040e9e8f68707466740-1"><span class="crayon-v">php</span><span class="crayon-h"> </span><span class="crayon-o">-</span><span class="crayon-i">f</span><span class="crayon-h"> </span><span class="crayon-v">bin</span><span class="crayon-o">/</span><span class="crayon-e">magento </span><span class="crayon-v">module</span><span class="crayon-o">:</span><span class="crayon-e">enable </span><span class="crayon-v">Firebear_ImportExport</span></div></div></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+
+<p>Only if you want to use Dropbox features :</p>
+<link rel="stylesheet" type="text/css" href="https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/themes/github/github.css">
+<div id="crayon-5ab040e9e8f72328663475" class="crayon-syntax crayon-theme-github crayon-font-monaco crayon-os-mac print-yes notranslate" data-settings=" minimize scroll-mouseover" style="margin: 5px auto; float: none; clear: none; font-size: 12px !important; line-height: 15px !important; height: auto;">
+<div class="crayon-toolbar" data-settings=" mouseover overlay hide delay" style="font-size: 12px !important; height: 18px !important; line-height: 18px !important; margin-top: -19px; display: none; z-index: 4;"><span class="crayon-title"></span>
+<div class="crayon-tools" style="font-size: 12px !important;height: 18px !important; line-height: 18px !important;"><div class="crayon-button crayon-nums-button crayon-pressed" title="Toggle Line Numbers"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-plain-button" title="Toggle Plain Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-wrap-button" title="Toggle Line Wrap"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-expand-button" title="Expand Code" style="display: none;"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-copy-button" title="Copy"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-popup-button" title="Open Code In New Window"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div></div></div>
+<div class="crayon-info" style="min-height: 16.8px !important; line-height: 16.8px !important;"></div>
+<div class="crayon-plain-wrap"><textarea wrap="soft" class="crayon-plain print-no" data-settings="dblclick" readonly="" style="tab-size: 4; font-size: 12px !important; line-height: 15px !important; z-index: 0; opacity: 0; overflow: hidden;">composer require dropbox/dropbox-sdk</textarea></div>
+<div class="crayon-main" style="position: relative; z-index: 1; overflow: hidden;">
+<table class="crayon-table" style="">
+<tbody><tr class="crayon-row">
+<td class="crayon-nums " data-settings="show">
+<div class="crayon-nums-content" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-num" data-line="crayon-5ab040e9e8f72328663475-1">1</div></div>
+</td>
+<td class="crayon-code"><div class="crayon-pre" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-line" id="crayon-5ab040e9e8f72328663475-1"><span class="crayon-e">composer </span><span class="crayon-e">require </span><span class="crayon-v">dropbox</span><span class="crayon-o">/</span><span class="crayon-v">dropbox</span><span class="crayon-o">-</span><span class="crayon-v">sdk</span></div></div></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+
+<p>then:</p>
+<link rel="stylesheet" type="text/css" href="https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/themes/github/github.css">
+<div id="crayon-5ab040e9e8f77687026367" class="crayon-syntax crayon-theme-github crayon-font-monaco crayon-os-mac print-yes notranslate" data-settings=" minimize scroll-mouseover" style="margin: 5px auto; float: none; clear: none; font-size: 12px !important; line-height: 15px !important; height: auto;">
+<div class="crayon-toolbar" data-settings=" mouseover overlay hide delay" style="font-size: 12px !important; height: 18px !important; line-height: 18px !important; margin-top: -19px; display: none; z-index: 4;"><span class="crayon-title"></span>
+<div class="crayon-tools" style="font-size: 12px !important;height: 18px !important; line-height: 18px !important;"><div class="crayon-button crayon-nums-button crayon-pressed" title="Toggle Line Numbers"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-plain-button" title="Toggle Plain Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-wrap-button" title="Toggle Line Wrap"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-expand-button" title="Expand Code" style="display: none;"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-copy-button" title="Copy"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-popup-button" title="Open Code In New Window"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div></div></div>
+<div class="crayon-info" style="min-height: 16.8px !important; line-height: 16.8px !important;"></div>
+<div class="crayon-plain-wrap"><textarea wrap="soft" class="crayon-plain print-no" data-settings="dblclick" readonly="" style="tab-size: 4; font-size: 12px !important; line-height: 15px !important; z-index: 0; opacity: 0; overflow: hidden;">php -f bin/magento setup:upgrade</textarea></div>
+<div class="crayon-main" style="position: relative; z-index: 1; overflow: hidden;">
+<table class="crayon-table" style="">
+<tbody><tr class="crayon-row">
+<td class="crayon-nums " data-settings="show">
+<div class="crayon-nums-content" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-num" data-line="crayon-5ab040e9e8f77687026367-1">1</div></div>
+</td>
+<td class="crayon-code"><div class="crayon-pre" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-line" id="crayon-5ab040e9e8f77687026367-1"><span class="crayon-v">php</span><span class="crayon-h"> </span><span class="crayon-o">-</span><span class="crayon-i">f</span><span class="crayon-h"> </span><span class="crayon-v">bin</span><span class="crayon-o">/</span><span class="crayon-e">magento </span><span class="crayon-v">setup</span><span class="crayon-o">:</span><span class="crayon-v">upgrade</span></div></div></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+
+<p>and:</p>
+<link rel="stylesheet" type="text/css" href="https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/themes/github/github.css">
+<div id="crayon-5ab040e9e8f7b131740514" class="crayon-syntax crayon-theme-github crayon-font-monaco crayon-os-mac print-yes notranslate" data-settings=" minimize scroll-mouseover" style="margin: 5px auto; float: none; clear: none; font-size: 12px !important; line-height: 15px !important; height: auto;">
+<div class="crayon-toolbar" data-settings=" mouseover overlay hide delay" style="font-size: 12px !important; height: 18px !important; line-height: 18px !important; margin-top: -19px; display: none; z-index: 4;"><span class="crayon-title"></span>
+<div class="crayon-tools" style="font-size: 12px !important;height: 18px !important; line-height: 18px !important;"><div class="crayon-button crayon-nums-button crayon-pressed" title="Toggle Line Numbers"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-plain-button" title="Toggle Plain Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-wrap-button" title="Toggle Line Wrap"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-expand-button" title="Expand Code" style="display: none;"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-copy-button" title="Copy"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-popup-button" title="Open Code In New Window"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div></div></div>
+<div class="crayon-info" style="min-height: 16.8px !important; line-height: 16.8px !important;"></div>
+<div class="crayon-plain-wrap"><textarea wrap="soft" class="crayon-plain print-no" data-settings="dblclick" readonly="" style="tab-size: 4; font-size: 12px !important; line-height: 15px !important; z-index: 0; opacity: 0; overflow: hidden;">php -f bin/magento setup:static-content:deploy</textarea></div>
+<div class="crayon-main" style="position: relative; z-index: 1; overflow: hidden;">
+<table class="crayon-table" style="">
+<tbody><tr class="crayon-row">
+<td class="crayon-nums " data-settings="show">
+<div class="crayon-nums-content" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-num" data-line="crayon-5ab040e9e8f7b131740514-1">1</div></div>
+</td>
+<td class="crayon-code"><div class="crayon-pre" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-line" id="crayon-5ab040e9e8f7b131740514-1"><span class="crayon-v">php</span><span class="crayon-h"> </span><span class="crayon-o">-</span><span class="crayon-i">f</span><span class="crayon-h"> </span><span class="crayon-v">bin</span><span class="crayon-o">/</span><span class="crayon-e">magento </span><span class="crayon-v">setup</span><span class="crayon-o">:</span><span class="crayon-m">static</span><span class="crayon-o">-</span><span class="crayon-v">content</span><span class="crayon-o">:</span><span class="crayon-v">deploy</span></div></div></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+
+<p>5. Flush store cache; log out from the backend and log in again.</p>
+<link rel="stylesheet" type="text/css" href="https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/themes/github/github.css">
+<div id="crayon-5ab040e9e8f7f434264437" class="crayon-syntax crayon-theme-github crayon-font-monaco crayon-os-mac print-yes notranslate" data-settings=" minimize scroll-mouseover" style="margin: 5px auto; float: none; clear: none; font-size: 12px !important; line-height: 15px !important; height: auto;">
+<div class="crayon-toolbar" data-settings=" mouseover overlay hide delay" style="font-size: 12px !important; height: 18px !important; line-height: 18px !important; margin-top: -19px; display: none; z-index: 4;"><span class="crayon-title"></span>
+<div class="crayon-tools" style="font-size: 12px !important;height: 18px !important; line-height: 18px !important;"><div class="crayon-button crayon-nums-button crayon-pressed" title="Toggle Line Numbers"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-plain-button" title="Toggle Plain Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-wrap-button" title="Toggle Line Wrap"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-expand-button" title="Expand Code" style="display: none;"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-copy-button" title="Copy"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-popup-button" title="Open Code In New Window"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div></div></div>
+<div class="crayon-info" style="min-height: 16.8px !important; line-height: 16.8px !important;"></div>
+<div class="crayon-plain-wrap"><textarea wrap="soft" class="crayon-plain print-no" data-settings="dblclick" readonly="" style="tab-size: 4; font-size: 12px !important; line-height: 15px !important; z-index: 0; opacity: 0; overflow: hidden;">php -f bin/magento cache:clean&lt;a name="Dropbox"&gt;&lt;/a&gt;</textarea></div>
+<div class="crayon-main" style="position: relative; z-index: 1; overflow: hidden;">
+<table class="crayon-table" style="">
+<tbody><tr class="crayon-row">
+<td class="crayon-nums " data-settings="show">
+<div class="crayon-nums-content" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-num" data-line="crayon-5ab040e9e8f7f434264437-1">1</div></div>
+</td>
+<td class="crayon-code"><div class="crayon-pre" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-line" id="crayon-5ab040e9e8f7f434264437-1"><span class="crayon-v">php</span><span class="crayon-h"> </span><span class="crayon-o">-</span><span class="crayon-i">f</span><span class="crayon-h"> </span><span class="crayon-v">bin</span><span class="crayon-o">/</span><span class="crayon-e">magento </span><span class="crayon-v">cache</span><span class="crayon-o">:</span><span class="crayon-v">clean</span><span class="crayon-o">&lt;</span><span class="crayon-i">a</span><span class="crayon-h"> </span><span class="crayon-v">name</span><span class="crayon-o">=</span><span class="crayon-s">"Dropbox"</span><span class="crayon-o">&gt;</span><span class="crayon-o">&lt;</span><span class="crayon-o">/</span><span class="crayon-v">a</span><span class="crayon-o">&gt;</span></div></div></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+
+<p><a name="Getting Dropbox API"></a></p>
+<h2><span>Getting Dropbox API</span></h2>
+<ol>
+<li><span>Create </span><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://www.dropbox.com/" target="_blank"><span>Dropbox account</span></a></noindex><span>.</span></li>
+<li><span>Navigate to </span><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://www.dropbox.com/developers/apps" target="_blank"><span>My apps</span></a></noindex><span> screen and click ‘Create app’ button.</span></li>
+<li><span>Choose ‘Dropbox API’, select the most convenient ‘Type of access’, name your app, and click ‘Create app’ button.<br>
+<img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/DropBoxApp01.png" alt="" class="aligncenter size-full wp-image-18053" width="823" height="673" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/DropBoxApp01.png 823w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/DropBoxApp01-300x245.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/DropBoxApp01-768x628.png 768w" sizes="(max-width: 823px) 100vw, 823px"><br>
+</span></li>
+<li><span>At the app screen find App key, and App secret. You will need to submit these into the appropriate fields when creating an Import Job.<br>
+<img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/DropBoxApp02.png" alt="" class="aligncenter size-full wp-image-18052" width="827" height="504" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/DropBoxApp02.png 827w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/DropBoxApp02-300x183.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/DropBoxApp02-768x468.png 768w" sizes="(max-width: 827px) 100vw, 827px"></span><span><br>
+</span></li>
+<li><span>That’s it, now you have all necessary credentials to import files from your Dropbox account.</span></li>
+</ol>
+<p><a name="Standard Magento 2 import"></a></p>
+<h1>Standard Magento 2 import</h1>
+<p>Before going any further with Improved Import, make sure you have read manuals and understand what to do with the default Magento 2 import procedure!</p>
+<p>&nbsp;</p>
+<ul>
+<li><a href="https://firebearstudio.com/blog/the-complete-guide-to-magento-2-product-import-export.html" title="The Complete Guide to Magento 2 Product Import / Export" target="_blank" rel="noopener">The Complete Guide to Magento 2 Product Import / Export</a></li>
+<li><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="http://www.lexiconn.com/blog/2016/01/magento-2-import-configurable-products/" title="Magento 2 – Import Configurable Products" target="_blank">Magento 2 – Import Configurable Products</a></noindex></li>
+</ul>
+<p><a name="Extension Configuration"></a></p>
+<h1>Extension Configuration</h1>
+<p><span>Once installed the extension introduces its configuration section to </span><b>System &gt; Configuration &gt; Firebear Studio &gt; Import/Export</b><span>.</span></p>
+<p><span>The configuration section is represented with a single setting </span><strong>Create attribute values on the fly</strong><span>. The setting controls if the product attributes can be created directly from the import table.</span></p>
+<p><span>To create new attributes one should use custom column structure that will be covered later in this guide in the </span><strong>Product attribute values on the fly</strong><span> import section.</span><br>
+<a name="Import and Export Job grids"></a></p>
+<h1>Import and Export Job grids</h1>
+<p><span>Once done with the settings, the store owner can proceed to the Import and Export Job grids that can be found under </span><b>System &gt; Improved Import/Export &gt; Import Jobs</b><span> and </span><b>Export Jobs</b><span>.</span></p>
+<p><span>Import and Export Job grids have the same look and functionality and for convenience purposes we will cover both grids at the same time.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/01_Import-Jobs-Grid.jpg" alt="" class="aligncenter size-full wp-image-18054" width="1217" height="653" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/01_Import-Jobs-Grid.jpg 1217w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/01_Import-Jobs-Grid-300x161.jpg 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/01_Import-Jobs-Grid-768x412.jpg 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/01_Import-Jobs-Grid-1024x549.jpg 1024w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/01_Import-Jobs-Grid-280x150.jpg 280w" sizes="(max-width: 1217px) 100vw, 1217px"></p>
+<p><span>The grid displays the following information about each job:</span></p>
+<ul>
+<li><strong>ID</strong><span> – unique ID of the job;</span></li>
+<li><strong>Title</strong><span> – title of the job for internal identification purposes;</span></li>
+<li><strong>Status</strong><span> – current status of the job, whether it is enabled or disabled;</span></li>
+<li><strong>Cron</strong><span> – cron schedule, how often the job is launched automatically;</span></li>
+<li><strong>Frequency</strong><span> – one of the predefined frequency values, if selected, how often the job is launched automatically;</span></li>
+<li><strong>Entity Type</strong><span> – entity that the job imports to the store (products, advanced pricing, etc.);</span></li>
+<li><strong>Import Source</strong><span> – source file with the table from which the values should be imported, can be: file, ftp, sftp, url, Google sheet.</span></li>
+</ul>
+<p><span>All these columns can be adjusted using the ‘Columns’ button at the top of the screen.</span></p>
+<p><span>Particular jobs can be found with the ‘Filters’ button.</span></p>
+<p><span>And ideal grid view can be saved and loaded with the ‘Default View’ button.</span></p>
+<p><span>In the ‘Action’ column, you can edit and delete jobs as well as change their statuses.</span></p>
+<p><span>Alternatively, you can apply these actions to multiple jobs simultaneously.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/02_Import-Jobs-Actions.gif" alt="" class="aligncenter size-full wp-image-18055" width="1209" height="476"></p>
+<p><span>Note, that it is also possible to edit the job right from the grid. You only need to click on the job.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/03_Change-Cron-In-Grid.gif" alt="" class="aligncenter size-full wp-image-18056" width="1209" height="476"></p>
+<p><span>This is it for the job grids. Now, let’s add a new import job to see how it’s done.</span><br>
+<a name="Add new Import Job"></a></p>
+<h1><span>Add new Import Job</span></h1>
+<p><span>To add new import Job click ‘Add New Job’ button at the top of the job grid.</span></p>
+<p><span>The New Job screen consists of six configuration sections, let’s have a break down of each section to get a complete understanding what option does what.</span><br>
+<a name="General settings"></a></p>
+<h2><span>General settings</span></h2>
+<p><span>This set of settings defines the name of the job, schedule and general job behavior.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/04_ImportJob_GeneralSettings.png" alt="" class="aligncenter size-full wp-image-18057" width="1310" height="680" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/04_ImportJob_GeneralSettings.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/04_ImportJob_GeneralSettings-300x156.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/04_ImportJob_GeneralSettings-768x399.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/04_ImportJob_GeneralSettings-1024x532.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<ul>
+<li><strong>Enable Job</strong><span> setting controls whether the job enabled or disabled. Depending on the selected option, the job status is changed from ‘Enabled’ to ‘Disabled’ and vice versa.</span></li>
+<li><span>In the</span> <strong>Job Title</strong><span> we recommend you to use an expressive title that describes the new job. It will help you find the job in the grid or understand what jobs are enabled/disabled.</span></li>
+<li><span>Now, it is necessary to configure the </span><strong>Frequency</strong><span> of the import job. You can select one of the predefined values or stick to the ‘Custom’ Frequency, in this case proceed to the next item.</span></li>
+<li><strong>Cron Schedule</strong><span> allows you to take full advantage of the cron daemon. If you are not sure how to use it, feel free to take advantage of the following table and links to fully master it:<br>
+</span><span><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/05_ImportJob_Cron.png" alt="" class="aligncenter size-full wp-image-18058" width="981" height="180" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/05_ImportJob_Cron.png 981w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/05_ImportJob_Cron-300x55.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/05_ImportJob_Cron-768x141.png 768w" sizes="(max-width: 981px) 100vw, 981px"></span><p></p>
+<ul>
+<li>https://en.wikipedia.org/wiki/Cron</li>
+<li>http://crontab-generator.org/</li>
+<li>http://www.cronmaker.com/</li>
+<li>http://stackoverflow.com/questions/18919151/crontab-day-of-the-week-syntax</li>
+<li>http://devdocs.magento.com/guides/v2.0/config-guide/cli/config-cli-subcommands-cron.html</li>
+<li>https://firebearstudio.com/blog/magento-2-cron-configuration.html</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li><span>Next, in the </span><strong>Locale</strong><span> set the locale of the store you will be importing your products to.</span></li>
+<li><span>If you think that some of the imported products may have the same URLs as existing ones, switch </span><strong>Generate Unique Url if Duplicate</strong><span> on.</span></li>
+<li><span>Some of the stores, may be indexed for performance optimization, in such cases enable </span><strong>Re-index after Import</strong><span> setting.</span></li>
+</ul>
+<p><span>The first section of the import job configuration page is now complete. You know how to change job statuses and create cron schedules. The following gif illustrates the aforementioned processes:</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/06_ImportJob_GeneralGif.gif" alt="" class="aligncenter size-full wp-image-18059" width="1310" height="454"></p>
+<p><span>Make sure you have got everything correct before saving the job.</span><br>
+<a name="Import settings"></a></p>
+<h2><span>Import settings</span></h2>
+<p><span>Now, it is time to proceed to the second section of the New Job screen – </span><strong>Import Settings</strong><span>. Here, you can select the entity that will be imported. Currently, the extension allows you to import the following entities:</span></p>
+<ul>
+<li><span>Products;</span></li>
+<li><span>Categories;</span></li>
+<li><span>Customers and Addresses (single file);</span></li>
+<li><span>Customers Main File;</span></li>
+<li><span>Customer Addresses;</span></li>
+<li><span>Advanced Pricing.</span></li>
+</ul>
+<p><span>Let’s select ‘Products’ to illustrate other sections.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/07_ImportJob_ImportSettings.png" alt="" class="aligncenter size-full wp-image-18060" width="1310" height="330" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/07_ImportJob_ImportSettings.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/07_ImportJob_ImportSettings-300x76.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/07_ImportJob_ImportSettings-768x193.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/07_ImportJob_ImportSettings-1024x258.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"><br>
+<a name="Import behavior"></a></p>
+<h2><span>Import behavior</span></h2>
+<p><span>In this section, first you are to specify the Import Behavior. There are four default values:</span></p>
+<ul>
+<li><span>Add/Update;</span></li>
+<li><span>Only update;</span></li>
+<li><span>Replace;</span></li>
+<li><span>Delete.</span></li>
+</ul>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/08_ImportJob_ImportBehavior.png" alt="" class="aligncenter size-full wp-image-18061" width="1310" height="705" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/08_ImportJob_ImportBehavior.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/08_ImportJob_ImportBehavior-300x161.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/08_ImportJob_ImportBehavior-768x413.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/08_ImportJob_ImportBehavior-1024x551.png 1024w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/08_ImportJob_ImportBehavior-280x150.png 280w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>Each value does what it reads. Choose the one that suits your needs.</span></p>
+<p><span>Next, configure </span><strong>Validation Strategy</strong><span>. You can ‘Stop on Error’ or ‘Skip error entries’ during import process. And specify allowed error quantity, maybe a couple will do. </span></p>
+<p><span>Then, you are suggested to choose various </span><strong>separators</strong><span> in case the file you are importing differs in formatting from the native Magento 2 .CSV file. The separator values are the following:</span></p>
+<ul>
+<li><span>Field Separator;</span></li>
+<li><span>Multiple value separator;</span></li>
+<li><span>Category Levels separated by;</span></li>
+<li><span>Categories separated by.</span></li>
+</ul>
+<p><span>Default values of the Import Job separator fields correspond to the Magento 2 CSV file requirements, so, if you are using such CSV you shouldn’t change anything.</span></p>
+<p><span>If you are using new import table of which separators you are not sure of, you can open it with any editor (like MS Excel) and find what separators are used.</span><br>
+<a name="Import source"></a></p>
+<h2><span>Import source</span></h2>
+<p><strong>Import File Type</strong><span> section illustrates lots of useful improvements in comparison with the default import procedure. You can select one of three file types (the default import allows just CSV): CSV, XML, and TXT. Note that you can use XML files of the following format:</span><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://github.com/firebearstudio/magento2-import-export-sample-files/blob/master/Improved%20Import%20:%20Export%20-%20Sample%20Files/catalog_product_add.xml" target="_blank"> <span>Magento 2 Import Export Sample XML Files</span></a></noindex><span>. Alternatively, you can upload any other format, but it is necessary to use mapping. You can always find up-to-date sample import/export files in all formats at Firebear Github</span><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://github.com/firebearstudio/magento2-import-export-sample-files" target="_blank"> <span>Import Export Sample Files for Magento 2</span></a></noindex><span>.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/09_ImportJob_ImportSource.png" alt="" class="aligncenter size-full wp-image-18062" width="1310" height="420" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/09_ImportJob_ImportSource.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/09_ImportJob_ImportSource-300x96.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/09_ImportJob_ImportSource-768x246.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/09_ImportJob_ImportSource-1024x328.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>Next, choose your import source. It may be File, FTP, SFTP, URL, Dropbox, or Google Sheets.</span></p>
+<p><span>Yes, the Google Sheets, at last! 2.1.1 version of the extension introduced </span><a href="https://firebearstudio.com/blog/magento-2-google-sheet-import.html" target="_blank" rel="noopener"><strong>Full Support of Google Sheets</strong></a><span>. You can now, work with your colleagues on the same document, paste it and run the import jobs. Just like this.</span></p>
+<p><span>By the way, we have composed a </span><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://docs.google.com/spreadsheets/d/13FemIzzexF5koAdQYjbcKscqoCfXyknYWkQkbSZGPsk/edit?usp=sharing" target="_blank"><span>Master Import table in Google Sheets</span></a></noindex><span> to provide you with a comprehensive reference to the Magento 2 product import. Make sure to take full advantage of it.</span></p>
+<p><span>In case of ‘File’, you can use direct file upload or specify its path. In addition, you can specify the path to the directory with product images, however this is optional and you can upload images manually.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/10_ImportJob_ImportSourceFile.png" alt="" class="aligncenter size-full wp-image-18063" width="1310" height="625" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/10_ImportJob_ImportSourceFile.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/10_ImportJob_ImportSourceFile-300x143.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/10_ImportJob_ImportSourceFile-768x366.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/10_ImportJob_ImportSourceFile-1024x489.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>Dropbox upload requires the following parameters to be specified: File Path, App Key, App Secret, and Access Token.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/11_ImportJob_ImportSourceDropbox.png" alt="" class="aligncenter size-full wp-image-18064" width="1310" height="635" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/11_ImportJob_ImportSourceDropbox.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/11_ImportJob_ImportSourceDropbox-300x145.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/11_ImportJob_ImportSourceDropbox-768x372.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/11_ImportJob_ImportSourceDropbox-1024x496.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>For ‘FTP’ and ‘SFTP’, specify File Path, Host, Port, Username, and Password.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/12_ImportJob_ImportSourceFTP.png" alt="" class="aligncenter size-full wp-image-18065" width="1310" height="700" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/12_ImportJob_ImportSourceFTP.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/12_ImportJob_ImportSourceFTP-300x160.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/12_ImportJob_ImportSourceFTP-768x410.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/12_ImportJob_ImportSourceFTP-1024x547.png 1024w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/12_ImportJob_ImportSourceFTP-280x150.png 280w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>As for Google Sheets and URL upload, it is only necessary to paste the file URL in the appropriate field.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/13_ImportJob_ImportSourceGoogle.png" alt="" class="aligncenter size-full wp-image-18066" width="1310" height="405" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/13_ImportJob_ImportSourceGoogle.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/13_ImportJob_ImportSourceGoogle-300x93.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/13_ImportJob_ImportSourceGoogle-768x237.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/13_ImportJob_ImportSourceGoogle-1024x317.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>Note that for each upload type, the Improved Import / Export Magento 2 extension provides file validation (a big grey button below to the left).</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/14_ImportJob_ImportSourceValidate.png" alt="" class="aligncenter size-full wp-image-18067" width="1310" height="110" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/14_ImportJob_ImportSourceValidate.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/14_ImportJob_ImportSourceValidate-300x25.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/14_ImportJob_ImportSourceValidate-768x64.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/14_ImportJob_ImportSourceValidate-1024x86.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>This was as for the basic import job configuration. Now, you can click ‘Save &amp; Run’ button to test the newly created job. If the uploaded file has a structure that differs from the default import file, then you will need to apply mapping. If it satisfies the Magento 2 requirements, you can start the import process right now.</span><br>
+<a name="Map attributes"></a></p>
+<h2><span>Map attributes</span></h2>
+<p><span>If the import file has a custom structure that doesn’t fit the Magento 2 requirements, you can apply mapping. If not sure, you can check the sample import files here:</span><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://github.com/firebearstudio/magento2-import-export-sample-files" target="_blank"> <span>Import Export Sample Files for Magento 2</span></a></noindex><span>. </span></p>
+<p><span>The ‘Map Attributes’ section provides the ability to apply presets. There is a ‘Select A Platform’ field, in which you can select a platform to import a CSV file from. For example if you are migrating your Magento 1 store, you can take advantage of Magento 1 preset. Let’s select it.</span></p>
+<p><span>The extension will provide links to sample files, so you can view the structure of each one.</span></p>
+<p><span>Now, click the ‘Load Map Attributes’ button to automatically map attributes. The module will compare product attributes from your store (System Attribute) and attributes from the import file (Import Attribute), applying a mapping preset.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/15_ImportJob_MappingGif.gif" alt="" class="aligncenter size-full wp-image-18068" width="921" height="415"></p>
+<p><span>Once the preset is applied, the extension will automatically perform mapping for fields that don’t satisfy system requirements:</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/16_ImportJob_ImportSourceMapAttrib.png" alt="" class="aligncenter size-full wp-image-18069" width="1310" height="385" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/16_ImportJob_ImportSourceMapAttrib.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/16_ImportJob_ImportSourceMapAttrib-300x88.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/16_ImportJob_ImportSourceMapAttrib-768x226.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/16_ImportJob_ImportSourceMapAttrib-1024x301.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>At the same time, you can still do everything manually: select a default Magento 2 attribute in ‘System Attribute’ and specify an appropriate import attribute. Besides, you can type a default (hard coded) value for each attribute. It will be added to each imported item in the appropriate attribute column.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/17_ImportJob_MappingGif2.gif" alt="" class="aligncenter size-full wp-image-18070" width="921" height="490"></p>
+<p><span>To delete a mapping item, click on a black bin icon. When mapping configuration is prepared, to validate mapping – hit the appropriate button in the section.</span></p>
+<p><span>Now, you can save and run the new Import job or just save it.</span></p>
+<p><span>That’s it for Map Attributes section.</span><br>
+<a name="Configurable product import"></a></p>
+<h2><span>Custom logic for creation of configurable products</span></h2>
+<p><span>Improved Import and Export extension version 2.1.1 has added several fast and convenient ways of importing Configurable Products to your Magento 2 store.</span></p>
+<p><span>To import a configurable product with a bunch of assigned simple products now you only need a single attribute. Let’s break it down.</span></p>
+<p><span>In this section, we will only describe what each setting is responsible for and give general impression. If you are looking for in-depth guide on how to import configurable products using Improved Import and Export extension refer to the chapter ‘How to import configurable products’ of this manual.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/18_ImportJob_ImportConf1.png" alt="" class="aligncenter size-full wp-image-18071" width="1310" height="705" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/18_ImportJob_ImportConf1.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/18_ImportJob_ImportConf1-300x161.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/18_ImportJob_ImportConf1-768x413.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/18_ImportJob_ImportConf1-1024x551.png 1024w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/18_ImportJob_ImportConf1-280x150.png 280w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>The new section for configurable product import comes with the following settings:</span></p>
+<ul>
+<li><strong>On</strong><span> – defines whether the custom logic for creating configurable attributes is enabled;</span></li>
+<li><strong>Create Configurables Products</strong><span> – defines whether NEW configurable product should be created at your Magento 2 store if simple products have a reference to it, however the import file lacks this very product and it cannot be found at your store.</span><span><br>
+</span><i><span>For example:</span></i><span><br>
+</span><span>We are importing nine simple products that are referenced to configurable product with SKU:123. However, in the table there is no configurable product with SKU:123, and there is no such product in your Magento catalog. In this case a configurable product with SKU:123 will be created automatically, providing </span><strong>Create Configurable Products</strong><span> is enabled. Note: newly created configurable product will have the name same as SKU, and no price applied.</span></li>
+<li><strong>Configurable Product Condition</strong><span> – defines on what conditions the configurable product should be created. There are five condition types:</span>
+<ul>
+<li><strong>Create config product by the same attribute of simple products</strong><span> – allows assigning simple products to a configurable product using dedicated column where the SKU (or any other recurring value) of the configurable product is specified.</span><span><br>
+</span><em>How is it done</em><i><span>.</span></i><b><br>
+</b><span>In the import table, where you list all simple products that should be assigned to the configurable, you need to create a new column with a unique name. In the Master Table we use column ‘group’.</span><span><br>
+</span><span>In this column, next to the simple products, you need to specify the SKU of the configurable product you want this simple assigned to.<br>
+<img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/19_ImportJob_ImportConf2.png" alt="" class="aligncenter size-full wp-image-18072" width="1377" height="494" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/19_ImportJob_ImportConf2.png 1377w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/19_ImportJob_ImportConf2-300x108.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/19_ImportJob_ImportConf2-768x276.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/19_ImportJob_ImportConf2-1024x367.png 1024w" sizes="(max-width: 1377px) 100vw, 1377px"></span></li>
+<li><strong>Create configurable products by custom rules (part of a line before delimiter)</strong><span> –allows assigning simple products using SKU (or any dedicated column), where the extension reads part of the value before delimiter (which is specified separately).</span></li>
+<li><strong>Create configurable products by custom rules (part of a line after delimiter)</strong> <span>– allows assigning simple products using SKU (or any dedicated column), where the extension reads part of the value after delimiter (which is specified separately).</span></li>
+<li><strong>Create configurable products by custom rules (the number of characters from the beginning of the line)</strong><span> – allows assigning simple products using SKU (or any dedicated column), where the extension reads first N number of characters from the beginning of the line).</span></li>
+<li><strong>Create configurable products by custom rules (the number of characters from the ending of the line)</strong><span> – allows assigning simple products using SKU (or any dedicated column), where the extension reads first N number of characters from the beginning of the line).</span></li>
+</ul>
+</li>
+<li><strong>Attribute / column name on file</strong><span> – allows setting up the column, which defines Configurable Product Condition.</span></li>
+<li><strong>Delimiter</strong><span> – allows specifying a delimiter value, which defines Configurable Product Condition.</span></li>
+<li><strong>Count Symbols</strong><span> – allows specifying a number of symbols the extension should read considering Configurable Product Condition.</span></li>
+</ul>
+<p><span>Next comes the </span><b>Product attributes for variations</b><span> table, where the store owner selects the product attributes, available in the import table, that the extension should also consider when assigning simple products to a configurable one.</span></p>
+<p><b>For example:</b></p>
+<p><span>If several simple products have same attributes: size and color; and same Configurable Product Condition values, then a configurable product will be created. If some of the attributes differ, then some of the simple products with different attributes, will not be assigned to the configurable one.</span><br>
+<a name="Running the Job"></a></p>
+<h1><span>Running the Job</span></h1>
+<p><span>Now that we have covered all the Import Job settings it is high time to run the job.</span></p>
+<p><span>To run the job from the Magento 2 admin, previously, this was possible only via CLI, hit ‘Save &amp; Run’ button.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/20_ImportJob_Run.gif" alt="" class="aligncenter size-full wp-image-18073" width="1352" height="792"></p>
+<p><span>When the import is complete, the system will inform you whether the process went successfully or not. The detailed history log is also available on the appropriate page. In case of unsuccessful import, you will also see a detailed log with errors that are to be fixed:</span><br>
+<img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/21_ImportJob_Errors.jpg" alt="" class="aligncenter size-full wp-image-18074" width="1181" height="559" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/21_ImportJob_Errors.jpg 1181w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/21_ImportJob_Errors-300x142.jpg 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/21_ImportJob_Errors-768x364.jpg 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/21_ImportJob_Errors-1024x485.jpg 1024w" sizes="(max-width: 1181px) 100vw, 1181px"><span></span><br>
+<a name="Job history"></a></p>
+<h1><span>Job history</span></h1>
+<p><span>Another important aspect of the Improved Import and Export Magento 2 extension is a job history which is available for both import and export jobs. You can find it on each job screen. Open the job and click the ‘View History’ link. </span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/22_ImportJob_History.png" alt="" class="aligncenter size-full wp-image-18075" width="1310" height="120" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/22_ImportJob_History.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/22_ImportJob_History-300x27.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/22_ImportJob_History-768x70.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/22_ImportJob_History-1024x94.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>A new screen will be displayed. A grid with all runs is available there. You can download a log of each run, as well as view its type and start/finish time.</span><br>
+<img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/23_ImportJob_HistoryLog.png" alt="" class="aligncenter size-full wp-image-18076" width="1315" height="310" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/23_ImportJob_HistoryLog.png 1315w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/23_ImportJob_HistoryLog-300x71.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/23_ImportJob_HistoryLog-768x181.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/23_ImportJob_HistoryLog-1024x241.png 1024w" sizes="(max-width: 1315px) 100vw, 1315px"><br>
+<a name="Add new Export Job"></a></p>
+<h1>Add new Export Job</h1>
+<p><span>To create new Export Job hit the big orange ‘Add New Job’ button – you will be transferred to a new screen, which is divided into 4 sections: General Settings, Export Settings, Export Behavior, and Export Source. Let’s describe each one.</span><br>
+<a name="General settings export"></a></p>
+<h2><span>General settings</span></h2>
+<p><span>Here, you can enable/disable the job. Depending on the selected option, the job status is changed from ‘Enabled’ to ‘Disabled’ or vice versa.</span></p>
+<p><span>Next, type a job title. We recommend you to use an expressive title that describes your new job. This will help you find the job in the grid or understand what jobs are enabled/disabled.</span></p>
+<p><span>Now, it is necessary to configure the frequency of your export job. Although, you can always create a custom schedule (select the ‘Custom’ option in the ‘Frequency’ field), it is recommended to use the ‘Cron Schedule’ field (the field where you create a custom schedule) only if you understand cron well and have some previous experience in configuring this setting.</span></p>
+<p><span>Alternatively, it is possible to select one of the predefined schedules:</span></p>
+<ul>
+<li><span>None (manual run only)</span></li>
+<li><span>Every minute;</span></li>
+<li><span>Every hour;</span></li>
+<li><span>Every day at 3:00am;</span></li>
+<li><span>Every Monday at 3:00am;</span></li>
+<li><span>Every 1st day of month at 3:00am;</span></li>
+<li><span>Custom.</span></li>
+</ul>
+<p><span>In the end you are suggested to specify whether the additional_attributes column, where Magento 2 likes to put custom attributes should be split by attribute using </span><strong>Divide Additional Attributes</strong><span> setting.</span></p>
+<p><span>The first section of the export job configuration page is now complete. You know how to change job statuses and create cron schedules. The following gif illustrates the aforementioned processes:</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/24_ExportJob_Gif1.gif" alt="" class="aligncenter size-full wp-image-18077" width="1310" height="604"><br>
+<a name="Export settings"></a></p>
+<h2><span>Export settings</span></h2>
+<p><span>Now, it is necessary to proceed to the second section of the configuration page – Export Settings. Here, you can select an entity that will be exported. Currently, the extension allows you to export the following entities:</span></p>
+<ul>
+<li><span>Advanced Pricing;</span></li>
+<li><span>Products;</span></li>
+<li><span>Customers Main File;</span></li>
+<li><span>Customer Addresses;</span></li>
+<li><span>Order.</span></li>
+</ul>
+<p><span>As you can see, the first 4 entity types are available in the default export procedure. The Improved Import / Export Magento 2 extension adds a new one – Order. Thus, you can easily export all orders automatically according to the predefined schedule. Let’s describe how to configure other export job sections on the example of the ‘Order’ entity type. Select ‘Order’ in ‘Entity’.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/25_ExportJob_ExportSettings.png" alt="" class="aligncenter size-full wp-image-18078" width="1310" height="305" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/25_ExportJob_ExportSettings.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/25_ExportJob_ExportSettings-300x70.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/25_ExportJob_ExportSettings-768x179.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/25_ExportJob_ExportSettings-1024x238.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"><br>
+<a name="Export behavior"></a></p>
+<h2><span>Export behavior (CSV, XML, TXT Export)</span></h2>
+<p><span>This section allows selecting a file format. You can export orders and related data via the standard CSV format or choose XML or even TXT. Note that you can use XML files of the following format:</span><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://github.com/firebearstudio/magento2-import-export-sample-files/blob/master/Improved%20Import%20:%20Export%20-%20Sample%20Files/catalog_product_add.xml" target="_blank"> <span>Magento 2 Import Export Sample XML Files</span></a></noindex><span>. You can always find up-to-date sample import/export files in all formats at Firebear Github</span><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://github.com/firebearstudio/magento2-import-export-sample-files" target="_blank"> <span>Import Export Sample Files for Magento 2</span></a></noindex><span>.</span></p>
+<p><span>Next, specify field separator, multiple value separator, and field enclosure. Characters you specify there depend on system requirements of the platform you are going to export your order data to.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/26_ExportJob_ExportBehavior.png" alt="" class="aligncenter size-full wp-image-18079" width="1310" height="220" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/26_ExportJob_ExportBehavior.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/26_ExportJob_ExportBehavior-300x50.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/26_ExportJob_ExportBehavior-768x129.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/26_ExportJob_ExportBehavior-1024x172.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>Next, choose entities that will be included into a CSV file you are going to export. As we have selected ‘Order’ we have the following entities:</span></p>
+<ul>
+<li><span>Order;</span></li>
+<li><span>Items of Order;</span></li>
+<li><span>Addresses;</span></li>
+<li><span>Payments;</span></li>
+<li><span>Shipments;</span></li>
+<li><span>Item of Shipment;</span></li>
+<li><span>Invoices;</span></li>
+<li><span>Item of Invoice;</span></li>
+<li><span>Credit Memos;</span></li>
+<li><span>Items of Credit Memo.</span></li>
+<li><span>Note that some items may not be compatible.</span></li>
+</ul>
+<p><a name="Export source"></a></p>
+<h2><span>Export source</span></h2>
+<p><span>While selecting an export source, the extension offers 3 variants: File, FTP, and SFTP.</span></p>
+<p><span>Choose the first one and specify a file path – your export source configuration is complete.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/27_ExportJob_ExportSourceFile.png" alt="" class="aligncenter size-full wp-image-18080" width="1310" height="295" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/27_ExportJob_ExportSourceFile.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/27_ExportJob_ExportSourceFile-300x68.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/27_ExportJob_ExportSourceFile-768x173.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/27_ExportJob_ExportSourceFile-1024x231.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>In case of FTP or SFTP, it is also necessary to specify Host, Port, Username, and Password. You can always check whether the provided parameters are correct by clicking the ‘Check Connection’ button.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/28_ExportJob_ExportSourceFTP.png" alt="" class="aligncenter size-full wp-image-18081" width="1310" height="620" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/28_ExportJob_ExportSourceFTP.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/28_ExportJob_ExportSourceFTP-300x142.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/28_ExportJob_ExportSourceFTP-768x363.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/28_ExportJob_ExportSourceFTP-1024x485.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>This was a basic export job configuration. Now, you can click ‘Save &amp; Run’ to test the new job. If exported file has a structure that differs from the default export file, then apply mapping. If it satisfies the requirements of your external system, start export right now. Below, we describe this process in a more detailed manner.</span><br>
+<a name="Map attributes export"></a></p>
+<h2><span>Map attributes</span></h2>
+<p><span>In this section, you can export fields specified in mapping only or all entity-related attributes. Turn the appropriate feature on to get a file with selected options only.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/29_ExportJob_ExportMapGif.gif" alt="" class="aligncenter size-full wp-image-18082" width="1310" height="370"></p>
+<p><span>To do mapping, follow this step by step guide:</span></p>
+<p><span>1) Hit the ‘Add New’ button;</span></p>
+<p><span>2) Select an entity enabled in the ‘Export Behavior’ section (‘Entity’ column);</span></p>
+<p><span>3) Select a system attribute that should have a custom name in the export file (‘System Attribute’ column);</span></p>
+<p><span>4) Specify a custom name for the attribute selected in the previous step (‘Export Attribute’);</span></p>
+<p><span>5) If necessary, specify a hardcoded or default value for the attribute (‘Default Value’ column), which will be provided to all items in the attribute column;</span></p>
+<p><span>6) Repeat the previous steps to map more attributes.</span></p>
+<p><span>Note that you can delete each attribute mapping by clicking the black bin icon and move rows by clicking on the left dotted area and applying drag&amp;drop to the row.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/30_ExportJob_ExportMapGif1.gif" alt="" class="aligncenter size-full wp-image-18083" width="1310" height="444"><br>
+<a name="Filters export"></a></p>
+<h2><span>Filters</span></h2>
+<p><span>Now when you know how to apply mapping and use hardcoded (default) values, we’d like to describe how filters work. Follow these steps to master the feature:</span></p>
+<p><span>1) Click the ‘Add Filter’ button;</span></p>
+<p><span>2) Select an entity enabled in the ‘Export Behaviour’ section (‘Entity’ column);</span></p>
+<p><span>3) Select a system attribute that will be used as a basis of a new filter (‘Field’ column);</span></p>
+<p><span>4) Specify parameters that will be applied for filtering (‘Filter’ column).</span></p>
+<p><span>5) Repeat the previous steps to create more filters.</span></p>
+<p><span>Note that parameters applied for filtering vary, depending on the attribute chosen (field).</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/31_ExportJob_ExportFiltersGif.gif" alt="" class="aligncenter size-full wp-image-18084" width="1310" height="380"></p>
+<p><span>It is possible to delete each filter by clicking the black bin icon. To move rows, click on the left dotted area and drag&amp;drop the row.</span></p>
+<p><span>Now, you can save and run the new job as well as only save it. The appropriate orange buttons are available on the top of the screen.</span></p>
+<p><span>The process of running Export Jobs is similar to that of Import Jobs described previously.</span><br>
+<a name="CLI"></a></p>
+<h1>Run Import/Export Jobs Via CLI</h1>
+<p>Import cron jobs can be enabled, disabled, or started from the Magento 2 CLI interface.&nbsp;In the Magento 2 root folder, run the following command:</p>
+<link rel="stylesheet" type="text/css" href="https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/themes/github/github.css">
+<div id="crayon-5ab040e9e8f99913734987" class="crayon-syntax crayon-theme-github crayon-font-monaco crayon-os-mac print-yes notranslate" data-settings=" minimize scroll-mouseover" style="margin: 5px auto; float: none; clear: none; font-size: 12px !important; line-height: 15px !important; height: auto;">
+<div class="crayon-toolbar" data-settings=" mouseover overlay hide delay" style="font-size: 12px !important; height: 18px !important; line-height: 18px !important; margin-top: -19px; display: none; position: absolute; z-index: 2;"><span class="crayon-title"></span>
+<div class="crayon-tools" style="font-size: 12px !important;height: 18px !important; line-height: 18px !important;"><div class="crayon-button crayon-nums-button crayon-pressed" title="Toggle Line Numbers"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-plain-button" title="Toggle Plain Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-wrap-button" title="Toggle Line Wrap"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-expand-button" title="Expand Code" style="display: none;"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-copy-button" title="Copy"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-popup-button" title="Open Code In New Window"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div></div></div>
+<div class="crayon-info" style="min-height: 16.8px !important; line-height: 16.8px !important;"></div>
+<div class="crayon-plain-wrap"><textarea wrap="soft" class="crayon-plain print-no" data-settings="dblclick" readonly="" style="tab-size: 4; font-size: 12px !important; line-height: 15px !important; z-index: 0; opacity: 0; overflow: hidden;">php -f bin/magento import:job:COMMAND JOB_ID
+
+import:job:disable                        Disable Firebear Import Jobs
+import:job:enable                         Enable Firebear Import Jobs
+import:job:run                            Generate Firebear Import Jobs</textarea></div>
+<div class="crayon-main" style="position: relative; z-index: 1; overflow: hidden;">
+<table class="crayon-table" style="">
+<tbody><tr class="crayon-row">
+<td class="crayon-nums " data-settings="show">
+<div class="crayon-nums-content" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-num" data-line="crayon-5ab040e9e8f99913734987-1">1</div><div class="crayon-num crayon-striped-num" data-line="crayon-5ab040e9e8f99913734987-2">2</div><div class="crayon-num" data-line="crayon-5ab040e9e8f99913734987-3">3</div><div class="crayon-num crayon-striped-num" data-line="crayon-5ab040e9e8f99913734987-4">4</div><div class="crayon-num" data-line="crayon-5ab040e9e8f99913734987-5">5</div></div>
+</td>
+<td class="crayon-code"><div class="crayon-pre" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-line" id="crayon-5ab040e9e8f99913734987-1"><span class="crayon-v">php</span><span class="crayon-h"> </span><span class="crayon-o">-</span><span class="crayon-i">f</span><span class="crayon-h"> </span><span class="crayon-v">bin</span><span class="crayon-o">/</span><span class="crayon-e">magento </span><span class="crayon-v">import</span><span class="crayon-o">:</span><span class="crayon-v">job</span><span class="crayon-o">:</span><span class="crayon-e">COMMAND </span><span class="crayon-e">JOB_ID</span></div><div class="crayon-line crayon-striped-line" id="crayon-5ab040e9e8f99913734987-2">&nbsp;</div><div class="crayon-line" id="crayon-5ab040e9e8f99913734987-3"><span class="crayon-v">import</span><span class="crayon-o">:</span><span class="crayon-v">job</span><span class="crayon-o">:</span><span class="crayon-e">disable&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="crayon-e">Disable </span><span class="crayon-e">Firebear </span><span class="crayon-e">Import </span><span class="crayon-e">Jobs</span></div><div class="crayon-line crayon-striped-line" id="crayon-5ab040e9e8f99913734987-4"><span class="crayon-v">import</span><span class="crayon-o">:</span><span class="crayon-v">job</span><span class="crayon-o">:</span><span class="crayon-e">enable&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="crayon-e">Enable </span><span class="crayon-e">Firebear </span><span class="crayon-e">Import </span><span class="crayon-e">Jobs</span></div><div class="crayon-line" id="crayon-5ab040e9e8f99913734987-5"><span class="crayon-v">import</span><span class="crayon-o">:</span><span class="crayon-v">job</span><span class="crayon-o">:</span><span class="crayon-e">run&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="crayon-e">Generate </span><span class="crayon-e">Firebear </span><span class="crayon-e">Import </span><span class="crayon-v">Jobs</span></div></div></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+
+<p>You will see the following information in the terminal:</p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/import-cli-run.png" alt="" class="aligncenter size-full wp-image-16965" width="1392" height="384" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/import-cli-run.png 1392w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/import-cli-run-300x83.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/import-cli-run-768x212.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/import-cli-run-1024x282.png 1024w" sizes="(max-width: 1392px) 100vw, 1392px"></p>
+<p>This is how everything works:</p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/terminal1-import-cli.gif" alt="" class="aligncenter size-full wp-image-16966" width="1064" height="736"></p>
+<p><span style="font-weight: 400;">To control export jobs via CLI, use the following commands:</span></p>
+<link rel="stylesheet" type="text/css" href="https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/themes/github/github.css">
+<div id="crayon-5ab040e9e8fa4784565073" class="crayon-syntax crayon-theme-github crayon-font-monaco crayon-os-mac print-yes notranslate" data-settings=" minimize scroll-mouseover" style="margin: 5px auto; float: none; clear: none; font-size: 12px !important; line-height: 15px !important; height: auto;">
+<div class="crayon-toolbar" data-settings=" mouseover overlay hide delay" style="font-size: 12px !important; height: 18px !important; line-height: 18px !important; margin-top: -19px; display: none; position: absolute; z-index: 2;"><span class="crayon-title"></span>
+<div class="crayon-tools" style="font-size: 12px !important;height: 18px !important; line-height: 18px !important;"><div class="crayon-button crayon-nums-button crayon-pressed" title="Toggle Line Numbers"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-plain-button" title="Toggle Plain Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-wrap-button" title="Toggle Line Wrap"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-expand-button" title="Expand Code" style="display: none;"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-copy-button" title="Copy"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-popup-button" title="Open Code In New Window"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div></div></div>
+<div class="crayon-info" style="min-height: 16.8px !important; line-height: 16.8px !important;"></div>
+<div class="crayon-plain-wrap"><textarea wrap="soft" class="crayon-plain print-no" data-settings="dblclick" readonly="" style="tab-size: 4; font-size: 12px !important; line-height: 15px !important; z-index: 0; opacity: 0; overflow: hidden;">php -f bin/magento export:job:COMMAND JOB_ID
+
+export:job:disable &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Disable Firebear Export Jobs
+export:job:enable &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;Enable Firebear Export Jobs
+export:job:run &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Start Firebear Export Jobs</textarea></div>
+<div class="crayon-main" style="position: relative; z-index: 1; overflow: hidden;">
+<table class="crayon-table" style="">
+<tbody><tr class="crayon-row">
+<td class="crayon-nums " data-settings="show">
+<div class="crayon-nums-content" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-num" data-line="crayon-5ab040e9e8fa4784565073-1">1</div><div class="crayon-num crayon-striped-num" data-line="crayon-5ab040e9e8fa4784565073-2">2</div><div class="crayon-num" data-line="crayon-5ab040e9e8fa4784565073-3">3</div><div class="crayon-num crayon-striped-num" data-line="crayon-5ab040e9e8fa4784565073-4">4</div><div class="crayon-num" data-line="crayon-5ab040e9e8fa4784565073-5">5</div></div>
+</td>
+<td class="crayon-code"><div class="crayon-pre" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-line" id="crayon-5ab040e9e8fa4784565073-1"><span class="crayon-v">php</span><span class="crayon-h"> </span><span class="crayon-o">-</span><span class="crayon-i">f</span><span class="crayon-h"> </span><span class="crayon-v">bin</span><span class="crayon-o">/</span><span class="crayon-e">magento </span><span class="crayon-v">export</span><span class="crayon-o">:</span><span class="crayon-v">job</span><span class="crayon-o">:</span><span class="crayon-e">COMMAND </span><span class="crayon-e">JOB_ID</span></div><div class="crayon-line crayon-striped-line" id="crayon-5ab040e9e8fa4784565073-2">&nbsp;</div><div class="crayon-line" id="crayon-5ab040e9e8fa4784565073-3"><span class="crayon-v">export</span><span class="crayon-o">:</span><span class="crayon-v">job</span><span class="crayon-o">:</span><span class="crayon-i">disable</span><span class="crayon-h"> </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="crayon-e">Disable </span><span class="crayon-e">Firebear </span><span class="crayon-e">Export </span><span class="crayon-e">Jobs</span></div><div class="crayon-line crayon-striped-line" id="crayon-5ab040e9e8fa4784565073-4"><span class="crayon-v">export</span><span class="crayon-o">:</span><span class="crayon-v">job</span><span class="crayon-o">:</span><span class="crayon-i">enable</span><span class="crayon-h"> </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="crayon-h"> </span>&nbsp;<span class="crayon-e">Enable </span><span class="crayon-e">Firebear </span><span class="crayon-e">Export </span><span class="crayon-e">Jobs</span></div><div class="crayon-line" id="crayon-5ab040e9e8fa4784565073-5"><span class="crayon-v">export</span><span class="crayon-o">:</span><span class="crayon-v">job</span><span class="crayon-o">:</span><span class="crayon-i">run</span><span class="crayon-h"> </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="crayon-e">Start </span><span class="crayon-e">Firebear </span><span class="crayon-e">Export </span><span class="crayon-v">Jobs</span></div></div></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+
+<p>You will see the following information in the terminal:</p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/export-run-cli.png" alt="" class="aligncenter size-full wp-image-16964" width="1372" height="214" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/export-run-cli.png 1372w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/export-run-cli-300x47.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/export-run-cli-768x120.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/export-run-cli-1024x160.png 1024w" sizes="(max-width: 1372px) 100vw, 1372px"></p>
+<p>Both import and export commands:</p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/improved-import-cli-commands-import-export.png" alt="" class="aligncenter size-full wp-image-16967" width="1172" height="412" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/improved-import-cli-commands-import-export.png 1172w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/improved-import-cli-commands-import-export-300x105.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/improved-import-cli-commands-import-export-768x270.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/improved-import-cli-commands-import-export-1024x360.png 1024w" sizes="(max-width: 1172px) 100vw, 1172px"><br>
+<a name="Use cases"></a></p>
+<h1>Use cases and specific features</h1>
+<h2><span>Magento 2 Google Sheet Import </span></h2>
+<p><span>Improved Import and Export extension support Google Sheets, meaning you can now work in cooperation with your colleagues on a single Google Sheet, then paste its link to the Import Job and hit Run button. Pretty simple, huh?</span></p>
+<p><span>Moreover, with the new release Firebear Studio introduce Master Import Table, where we have gathered all product types and attributes available, to get you into import process in a quick and easy way. You can read more about the <a href="https://firebearstudio.com/blog/magento-2-google-sheet-import.html" target="_blank" rel="noopener">Master Table here</a></span><span>.</span></p>
+<p>Categories can be imported with different behavior – Add / Edit , Delete, and Replace which allows flexible category manipulations.</p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/32_Google_Gif.gif" alt="" class="aligncenter size-full wp-image-18085" width="1286" height="824"></p>
+<p><span>To import data from the Google Sheet File hit ‘Save and Run’ button.<br>
+</span><br>
+<a name="Tier Price import"></a></p>
+<h2>Tier Price import</h2>
+<p><span>With 2.1.1 release Tier Prices can be imported along with the products in the same file. This is now possible with </span><strong>tier_prices</strong><span> column. Note, how ‘priceS’ are plural, in comparison with native Magento 2 tier_price column. In other words, if you are using native Magento 2 import, you need two separate files to import tier prices and products.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/Tier_Prices_Import.png" alt="" class="aligncenter size-full wp-image-18092" width="1251" height="605" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/Tier_Prices_Import.png 1251w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/Tier_Prices_Import-300x145.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/Tier_Prices_Import-768x371.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/Tier_Prices_Import-1024x495.png 1024w" sizes="(max-width: 1251px) 100vw, 1251px"></p>
+<p><span>The tier_prices column is product specific and allows specifying multiple tier prices for each product. As you know, tier prices can be:</span></p>
+<ol>
+<li><span>A percent discount of the original product price;</span></li>
+<li><span>A flat price value.</span></li>
+</ol>
+<p><a name="Percent discount"></a></p>
+<h3>Percent discount</h3>
+<p><span>For percent discount one should use the following data format in the column:</span></p>
+<p><strong>Customer Group,Qty,Price,Percent,Website|next_tier</strong></p>
+<p><span>For example, the value:</span></p>
+<link rel="stylesheet" type="text/css" href="https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/themes/github/github.css">
+<div id="crayon-5ab040e9e8faa962098625" class="crayon-syntax crayon-theme-github crayon-font-monaco crayon-os-mac print-yes notranslate" data-settings=" minimize scroll-mouseover" style="margin: 5px auto; float: none; clear: none; font-size: 12px !important; line-height: 15px !important; height: auto;">
+<div class="crayon-toolbar" data-settings=" mouseover overlay hide delay" style="font-size: 12px !important; height: 18px !important; line-height: 18px !important; margin-top: -19px; display: none; z-index: 4;"><span class="crayon-title"></span>
+<div class="crayon-tools" style="font-size: 12px !important;height: 18px !important; line-height: 18px !important;"><div class="crayon-button crayon-nums-button crayon-pressed" title="Toggle Line Numbers"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-plain-button" title="Toggle Plain Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-wrap-button" title="Toggle Line Wrap"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-expand-button" title="Expand Code" style="display: none;"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-copy-button" title="Copy"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-popup-button" title="Open Code In New Window"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div></div></div>
+<div class="crayon-info" style="min-height: 16.8px !important; line-height: 16.8px !important;"></div>
+<div class="crayon-plain-wrap"><textarea wrap="soft" class="crayon-plain print-no" data-settings="dblclick" readonly="" style="tab-size: 4; font-size: 12px !important; line-height: 15px !important; z-index: 0; opacity: 0; overflow: hidden;">General,360,0,3,All|Retailer,540,0,5,All</textarea></div>
+<div class="crayon-main" style="position: relative; z-index: 1; overflow: hidden;">
+<table class="crayon-table" style="">
+<tbody><tr class="crayon-row">
+<td class="crayon-nums " data-settings="show">
+<div class="crayon-nums-content" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-num" data-line="crayon-5ab040e9e8faa962098625-1">1</div></div>
+</td>
+<td class="crayon-code"><div class="crayon-pre" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-line" id="crayon-5ab040e9e8faa962098625-1"><span class="crayon-v">General</span><span class="crayon-sy">,</span><span class="crayon-cn">360</span><span class="crayon-sy">,</span><span class="crayon-cn">0</span><span class="crayon-sy">,</span><span class="crayon-cn">3</span><span class="crayon-sy">,</span><span class="crayon-v">All</span><span class="crayon-o">|</span><span class="crayon-v">Retailer</span><span class="crayon-sy">,</span><span class="crayon-cn">540</span><span class="crayon-sy">,</span><span class="crayon-cn">0</span><span class="crayon-sy">,</span><span class="crayon-cn">5</span><span class="crayon-sy">,</span><span class="crayon-v">All</span></div></div></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+
+<p><span>Will get you:</span></p>
+<p><span>3% discount for group General when purchasing 360 items at any Website. And 5% discount for group Retailer when purchasing 540 items at any Website.</span></p>
+<p><span>As you can see, you set the Price here to 0.</span><br>
+<a name="Fixed discount"></a></p>
+<h3>Fixed discount</h3>
+<p><span>For fixed discountone should use the following data format in the column:</span></p>
+<p><strong>Customer Group,Qty,Price,Percent,Website|next_tier</strong></p>
+<p><span>For example, the value:</span></p>
+<link rel="stylesheet" type="text/css" href="https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/themes/github/github.css">
+<div id="crayon-5ab040e9e8faf522577156" class="crayon-syntax crayon-theme-github crayon-font-monaco crayon-os-mac print-yes notranslate" data-settings=" minimize scroll-mouseover" style="margin: 5px auto; float: none; clear: none; font-size: 12px !important; line-height: 15px !important; height: auto;">
+<div class="crayon-toolbar" data-settings=" mouseover overlay hide delay" style="font-size: 12px !important; height: 18px !important; line-height: 18px !important; margin-top: -19px; display: none; z-index: 4;"><span class="crayon-title"></span>
+<div class="crayon-tools" style="font-size: 12px !important;height: 18px !important; line-height: 18px !important;"><div class="crayon-button crayon-nums-button crayon-pressed" title="Toggle Line Numbers"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-plain-button" title="Toggle Plain Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-wrap-button" title="Toggle Line Wrap"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-expand-button" title="Expand Code" style="display: none;"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-copy-button" title="Copy"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-popup-button" title="Open Code In New Window"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div></div></div>
+<div class="crayon-info" style="min-height: 16.8px !important; line-height: 16.8px !important;"></div>
+<div class="crayon-plain-wrap"><textarea wrap="soft" class="crayon-plain print-no" data-settings="dblclick" readonly="" style="tab-size: 4; font-size: 12px !important; line-height: 15px !important; z-index: 0; opacity: 0; overflow: hidden;">General,100,10,0,All|Retailer,200,9,0,All</textarea></div>
+<div class="crayon-main" style="position: relative; z-index: 1; overflow: hidden;">
+<table class="crayon-table" style="">
+<tbody><tr class="crayon-row">
+<td class="crayon-nums " data-settings="show">
+<div class="crayon-nums-content" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-num" data-line="crayon-5ab040e9e8faf522577156-1">1</div></div>
+</td>
+<td class="crayon-code"><div class="crayon-pre" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-line" id="crayon-5ab040e9e8faf522577156-1"><span class="crayon-v">General</span><span class="crayon-sy">,</span><span class="crayon-cn">100</span><span class="crayon-sy">,</span><span class="crayon-cn">10</span><span class="crayon-sy">,</span><span class="crayon-cn">0</span><span class="crayon-sy">,</span><span class="crayon-v">All</span><span class="crayon-o">|</span><span class="crayon-v">Retailer</span><span class="crayon-sy">,</span><span class="crayon-cn">200</span><span class="crayon-sy">,</span><span class="crayon-cn">9</span><span class="crayon-sy">,</span><span class="crayon-cn">0</span><span class="crayon-sy">,</span><span class="crayon-v">All</span></div></div></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+
+<p><span>Will get you</span></p>
+<p><span>$10 price for products purchased in quantity of 100, by group General at any Website. And $9 price for products purchased in quantity of 200, by group Retailer at any Website.</span></p>
+<p><span>As you can see, you set the Percent here to 0.</span><br>
+<a name="Categories import"></a></p>
+<h2><span>Categories import</span></h2>
+<p><span>Categories can be imported with different behavior, which allows for flexible category manipulations:</span></p>
+<ul>
+<li><span>Add/Edit;</span></li>
+<li><span>Delete;</span></li>
+<li><span>Replace.</span></li>
+</ul>
+<p><span>The process behind the category import and simple and has not peculiarities, you can in the process described in the ‘Add new Import Job’ chapter of this manual.</span></p>
+<p><span>To import categories to Magento 2 you need a file with the following structure:</span><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://github.com/firebearstudio/magento2-import-export-sample-files/blob/9453aa602b502e99594680a31fbcb8d97400c258/Improved%20Import%20:%20Export%20-%20Sample%20Files/categories_add.csv" target="_blank"> <b>Download sample CSV files for categories import to Magento 2.</b></a></noindex></p>
+<p><span>Category import offers different opportunities, so you can set a category position and location:</span></p>
+<ul>
+<li><span>Import by name and full path to category &nbsp;(Default Category/Women/Dresses);</span></li>
+<li><span>Import by category name &amp; path to category;</span></li>
+<li><span>Import by parent category id (parent_id).</span></li>
+</ul>
+<p><span>CSV file columns: </span></p>
+<ul>
+<li><span>name – Category name;</span></li>
+<li><span>parent_id – existing parent category id;</span></li>
+<li><span>url_key – URL keys of category;</span></li>
+<li><span>description – category description;</span></li>
+<li><span>is_active – category Enabled / Disabled;</span></li>
+<li><span>include_in_menu – include category to main menu on frontend;</span></li>
+<li><span>is_anchor – &nbsp;Is Anchor – required for displaying layered navigation on category;</span></li>
+<li><span>custom_layout_update – custom XML layout update for category.</span></li>
+</ul>
+<p><a name="Product attribute import"></a></p>
+<h2><span>Product attributes import – create new attributes on the fly during the product import</span></h2>
+<p><span>The idea behind the import of product attributes to Magento 2 on the fly during the product import is pretty simple – instead of having only attribute name on a column with attributes, we place there all data required to create an attribute.</span></p>
+<p><span>For instance, attribute set, frontend labels, scopes, etc. You can find a structure sample and a sample CSV file below. Please follow the example carefully and import a CSV file with products first. If it works correctly, you can create a custom attribute column and add new attributes. This will reduce possible issues, debug time, and maintenance time.</span></p>
+<p><span>The general format of an attribute creation column can be described as follows:</span></p>
+<p><b>attribute|attribute_property_name:attribute_property_value|…</b></p>
+<p><span>To separate values use pipe “|” symbol. Note, that the new attribute column should ALWAYS start with ‘attribute’, it allows the extension to understand that this is a new attribute.</span><br>
+<a name="Composing new attribute"></a></p>
+<h3><span>Composing new attribute</span></h3>
+<p><span>Let’s say, we want to create an attribute for the product size. Let’s list the values of the attribute, and put a required import values after the hyphen in italics next to them:</span></p>
+<ol>
+<li><span>attribute</span></li>
+<li><span>Attribute code will be ‘size’ – </span><i><span>attribute_code:size</span></i></li>
+<li><span>Catalog Input Type for Store Owner will be ‘dropdown’ – </span><i><span>frontend_input:select</span></i></li>
+<li><span>Values Required will be set to ‘No’ –</span><i><span> is_required:0</span></i></li>
+<li><span>Scope will be set to ‘Global’ – </span><i><span>is_global:1</span></i></li>
+<li><span>Default Value of the attribute will be size ‘XS’ – </span><i><span>default_value_text:XS text</span></i></li>
+<li><span>Unique Value will be set to ‘No’ – </span><i><span>is_unique:0</span></i></li>
+<li><span>Add to Column Options will be set to ‘Yes’ –</span><i><span> is_used_in_grid:1</span></i></li>
+<li><span>Use in Filter Options will be set to ‘Yes’ – </span><i><span>is_filterable_in_grid:1</span></i></li>
+<li><span>Use in Search will be set to ‘Yes’ – </span><i><span>is_searchable:1</span></i></li>
+<li><span>Search Weight will be set to ‘3’ – </span><i><span>search_weight:3</span></i></li>
+<li><span>Visible in Advanced Search will be set to ‘No’ – </span><i><span>is_visible_in_advanced_search:0</span></i></li>
+<li><span>Comparable on Storefront will be set to ‘No’ – </span><i><span>is_comparable:0</span></i></li>
+<li><span>Use in Layered Navigation will be set to ‘Yes’ –</span><i><span> is_filterable:1</span></i></li>
+<li><span>Use in Search Results Layered Navigation will be set to ‘Yes’ – </span><i><span>is_filterable_in_search:1</span></i></li>
+<li><span>Attribute position in layered navigation will be set to “2” – </span><i><span>position:2</span></i></li>
+<li><span>Use for Promo Rule Conditions will be set to ‘No’ –</span><i><span> is_used_for_promo_rules:0</span></i></li>
+<li><span>Allow HTML Tags on Storefront will be set to ‘Yes’ – </span><i><span>is_html_allowed_on_front:1</span></i></li>
+<li><span>Visible on Catalog Pages on Storefront will be set to ‘Yes’ –</span><i><span> is_visible_on_front:1</span></i></li>
+<li><span>Used in Product Listing will be set to ‘No’ – </span><i><span>used_in_product_listing:0</span></i></li>
+<li><span>Used for Sorting in Product Listing will be set to ‘Yes’ –</span><i><span> used_for_sort_by:1</span></i></li>
+<li><span>Default label will be ‘Size’ – </span><i><span>frontend_label_0:Size</span></i></li>
+<li><span>Default label for store ID:1 will be ‘Size’ – </span><i><span>frontend_label_1:Size</span></i></li>
+<li><span>Will belong to ‘Default’ attribute set – </span><i><span>attribute_set:Default</span></i></li>
+</ol>
+<p><span>Now we have specified all necessary values for the new attribute. We only need to copy and paste attribute values after the hyphen, and separate them with a pipe delimiter. So the column with the new attribute will be named like this:</span></p>
+<link rel="stylesheet" type="text/css" href="https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/themes/github/github.css">
+<div id="crayon-5ab040e9e8fb8609404087" class="crayon-syntax crayon-theme-github crayon-font-monaco crayon-os-mac print-yes notranslate" data-settings=" minimize scroll-mouseover" style="margin: 5px auto; float: none; clear: none; font-size: 12px !important; line-height: 15px !important; height: auto;">
+<div class="crayon-toolbar" data-settings=" mouseover overlay hide delay" style="font-size: 12px !important; height: 18px !important; line-height: 18px !important; margin-top: -19px; display: none; z-index: 4;"><span class="crayon-title"></span>
+<div class="crayon-tools" style="font-size: 12px !important;height: 18px !important; line-height: 18px !important;"><div class="crayon-button crayon-nums-button crayon-pressed" title="Toggle Line Numbers"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-plain-button" title="Toggle Plain Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-wrap-button" title="Toggle Line Wrap"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-expand-button" title="Expand Code"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-copy-button" title="Copy"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div><div class="crayon-button crayon-popup-button" title="Open Code In New Window"><div class="crayon-button-icon" style="background-size: 48px 128px; background-image: url(&quot;https://firebearstudio.com/blog/wp-content/plugins/crayon-syntax-highlighter/css/images/toolbar/buttons@2x.png&quot;);"></div></div></div></div>
+<div class="crayon-info" style="min-height: 16.8px !important; line-height: 16.8px !important;"></div>
+<div class="crayon-plain-wrap"><textarea wrap="soft" class="crayon-plain print-no" data-settings="dblclick" readonly="" style="tab-size: 4; font-size: 12px !important; line-height: 15px !important; z-index: 0; opacity: 0; overflow: hidden;">attribute|attribute_code:size|frontend_input:select|is_required:0|is_global:1|default_value_text:XS text|is_unique:0|is_used_in_grid:1|is_filterable_in_grid:1|is_searchable:1|search_weight:3|is_visible_in_advanced_search:0|is_comparable:0|is_filterable:1|is_filterable_in_search:1|position:2|is_used_for_promo_rules:0|is_html_allowed_on_front:1|is_visible_on_front:1|used_in_product_listing:0|used_for_sort_by:1|frontend_label_0:Size|frontend_label_1:Size|attribute_set:Default</textarea></div>
+<div class="crayon-main" style="position: relative; z-index: 1; overflow: hidden;">
+<table class="crayon-table" style="">
+<tbody><tr class="crayon-row">
+<td class="crayon-nums " data-settings="show">
+<div class="crayon-nums-content" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-num" data-line="crayon-5ab040e9e8fb8609404087-1">1</div></div>
+</td>
+<td class="crayon-code"><div class="crayon-pre" style="font-size: 12px !important; line-height: 15px !important;"><div class="crayon-line" id="crayon-5ab040e9e8fb8609404087-1"><span class="crayon-v">attribute</span><span class="crayon-o">|</span><span class="crayon-v">attribute_code</span><span class="crayon-o">:</span><span class="crayon-v">size</span><span class="crayon-o">|</span><span class="crayon-v">frontend_input</span><span class="crayon-o">:</span><span class="crayon-v">select</span><span class="crayon-o">|</span><span class="crayon-v">is_required</span><span class="crayon-o">:</span><span class="crayon-cn">0</span><span class="crayon-o">|</span><span class="crayon-v">is_global</span><span class="crayon-o">:</span><span class="crayon-cn">1</span><span class="crayon-o">|</span><span class="crayon-v">default_value_text</span><span class="crayon-o">:</span><span class="crayon-e">XS </span><span class="crayon-v">text</span><span class="crayon-o">|</span><span class="crayon-v">is_unique</span><span class="crayon-o">:</span><span class="crayon-cn">0</span><span class="crayon-o">|</span><span class="crayon-v">is_used_in_grid</span><span class="crayon-o">:</span><span class="crayon-cn">1</span><span class="crayon-o">|</span><span class="crayon-v">is_filterable_in_grid</span><span class="crayon-o">:</span><span class="crayon-cn">1</span><span class="crayon-o">|</span><span class="crayon-v">is_searchable</span><span class="crayon-o">:</span><span class="crayon-cn">1</span><span class="crayon-o">|</span><span class="crayon-v">search_weight</span><span class="crayon-o">:</span><span class="crayon-cn">3</span><span class="crayon-o">|</span><span class="crayon-v">is_visible_in_advanced_search</span><span class="crayon-o">:</span><span class="crayon-cn">0</span><span class="crayon-o">|</span><span class="crayon-v">is_comparable</span><span class="crayon-o">:</span><span class="crayon-cn">0</span><span class="crayon-o">|</span><span class="crayon-v">is_filterable</span><span class="crayon-o">:</span><span class="crayon-cn">1</span><span class="crayon-o">|</span><span class="crayon-v">is_filterable_in_search</span><span class="crayon-o">:</span><span class="crayon-cn">1</span><span class="crayon-o">|</span><span class="crayon-v">position</span><span class="crayon-o">:</span><span class="crayon-cn">2</span><span class="crayon-o">|</span><span class="crayon-v">is_used_for_promo_rules</span><span class="crayon-o">:</span><span class="crayon-cn">0</span><span class="crayon-o">|</span><span class="crayon-v">is_html_allowed_on_front</span><span class="crayon-o">:</span><span class="crayon-cn">1</span><span class="crayon-o">|</span><span class="crayon-v">is_visible_on_front</span><span class="crayon-o">:</span><span class="crayon-cn">1</span><span class="crayon-o">|</span><span class="crayon-v">used_in_product_listing</span><span class="crayon-o">:</span><span class="crayon-cn">0</span><span class="crayon-o">|</span><span class="crayon-v">used_for_sort_by</span><span class="crayon-o">:</span><span class="crayon-cn">1</span><span class="crayon-o">|</span><span class="crayon-v">frontend_label_0</span><span class="crayon-o">:</span><span class="crayon-v">Size</span><span class="crayon-o">|</span><span class="crayon-v">frontend_label_1</span><span class="crayon-o">:</span><span class="crayon-v">Size</span><span class="crayon-o">|</span><span class="crayon-v">attribute_set</span><span class="crayon-o">:</span><span class="crayon-st">Default</span></div></div></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+
+<p><a name="Attribute value reference table"></a></p>
+<h3><span>Attribute value reference table</span></h3>
+<p><span>In the table below, you will find each property required for attribute creation in Magento 2 as well as appropriate possible values. As you can see, only attribute set and frontend label are required for creating a new attribute in Magento 2 during the import process. Another quite important attribute property is attribute code which actually defines the type of your attribute (text field, dropdown etc). If it is not specified, the attribute will be created with type XXX</span></p>
+<p><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://github.com/firebearstudio/magento2-import-export-sample-files/blob/master/Improved%20Import%20:%20Export%20-%20Sample%20Files/products_2_add_with_new_attributes.csv" target="_blank"><strong>Download CSV file sample for import product attributes on the fly</strong></a></noindex></p>
+<table width="100%">
+<thead>
+<tr>
+<td><strong>Code</strong></td>
+<td><strong>Description</strong></td>
+<td><strong>Default value</strong></td>
+<td><strong>Required</strong></td>
+<td><strong>type</strong></td>
+<td><strong>Values</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attribute_set</td>
+<td>Attribute Sets<br>
+Comma separated attribute sets names</td>
+<td></td>
+<td>Yes</td>
+<td>text</td>
+<td>For example:&nbsp;<strong>Default,Accessories</strong></td>
+</tr>
+<tr>
+<td>frontend_label_0</td>
+<td>Default label</td>
+<td></td>
+<td>Yes</td>
+<td>text</td>
+<td></td>
+</tr>
+<tr>
+<td>frontend_label_[n]</td>
+<td>Default label for specified store<br>
+Where&nbsp;<strong>[n]</strong>&nbsp;is the store id</td>
+<td></td>
+<td></td>
+<td>text</td>
+<td></td>
+</tr>
+<tr>
+<td>frontend_input</td>
+<td>Catalog Input Type for Store Owner</td>
+<td></td>
+<td></td>
+<td>select</td>
+<td>text: Text Field<br>
+textarea: Text Area<br>
+date: Date<br>
+boolean: Yes/No<br>
+multiselect: Multiple Select<br>
+select: Dropdown<br>
+price: Price<br>
+media_image: Media Image<br>
+swatch_visual: Visual Swatch<br>
+swatch_text: Text Swatch<br>
+weee: Fixed Product Tax</td>
+</tr>
+<tr>
+<td>attribute_code</td>
+<td>Attribute Code<br>
+This is used internally. Make sure you don’t use spaces or more than 30 symbols.</td>
+<td></td>
+<td></td>
+<td>text</td>
+<td></td>
+</tr>
+<tr>
+<td>is_required</td>
+<td>Values Required</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1, 0</td>
+</tr>
+<tr>
+<td>is_global</td>
+<td>Scope<br>
+Declare attribute value saving scope</td>
+<td>0</td>
+<td></td>
+<td>select</td>
+<td>0: Store View<br>
+1: Global<br>
+2: Website</td>
+</tr>
+<tr>
+<td>default_value_text</td>
+<td>Default Value<br>
+Used for text attributes</td>
+<td></td>
+<td></td>
+<td>text</td>
+<td></td>
+</tr>
+<tr>
+<td>default_value_textarea</td>
+<td>Default Value<br>
+Used for textarea attributes</td>
+<td></td>
+<td></td>
+<td>text</td>
+<td></td>
+</tr>
+<tr>
+<td>default_value_date</td>
+<td>Default Value<br>
+Used for date attributes</td>
+<td></td>
+<td></td>
+<td>text</td>
+<td>Format: mm/dd/YYYY (04/19/2016)</td>
+</tr>
+<tr>
+<td>default_value_yesno</td>
+<td>Default Value<br>
+Used for yes/no attributes</td>
+<td></td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>is_unique</td>
+<td>Unique Value<br>
+Not shared with other products</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>frontend_class</td>
+<td>Input Validation for Store Owner</td>
+<td></td>
+<td></td>
+<td>select</td>
+<td>validate-number<br>
+validate-digits<br>
+validate-email<br>
+validate-url<br>
+validate-alpha<br>
+validate-alphanum</td>
+</tr>
+<tr>
+<td>is_used_in_grid</td>
+<td>Add to Column Options</td>
+<td>1</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>is_filterable_in_grid</td>
+<td>Use in Filter Options</td>
+<td>1</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>is_searchable</td>
+<td>Use in Search</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>search_weight</td>
+<td>Search Weight</td>
+<td></td>
+<td></td>
+<td>integer</td>
+<td></td>
+</tr>
+<tr>
+<td>is_visible_in_advanced_search</td>
+<td>Visible in Advanced Search</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>is_comparable</td>
+<td>Comparable on Storefront</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>is_filterable</td>
+<td>Use in Layered Navigation</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>is_filterable_in_search</td>
+<td>Use in Search Results Layered Navigation</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>position</td>
+<td>Attribute position in layered navigation</td>
+<td></td>
+<td></td>
+<td>integer</td>
+<td></td>
+</tr>
+<tr>
+<td>is_used_for_promo_rules</td>
+<td>Use for Promo Rule Conditions</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>is_html_allowed_on_front</td>
+<td>Allow HTML Tags on Storefront</td>
+<td>1</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>is_visible_on_front</td>
+<td>Visible on Catalog Pages on Storefront</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>used_in_product_listing</td>
+<td>Used in Product Listing</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+<tr>
+<td>used_for_sort_by</td>
+<td>Used for Sorting in Product Listing</td>
+<td>0</td>
+<td></td>
+<td>yes/no</td>
+<td>1,0</td>
+</tr>
+</tbody>
+</table>
+<p><a name="Configurable Product Import"></a></p>
+<h2><span>Configurable Product Import</span></h2>
+<p><span>All the examples in this chapter are written in reference to the </span><a href="https://firebearstudio.com/blog/magento-2-google-sheet-import.html" target="_blank" rel="noopener"><strong>Master Import Table</strong></a><span> </span><span>we have composed for your convenience. Before proceeding to creating configurable products during the &nbsp;import process, please, read carefully about the Master Table and its use.</span></p>
+<p><span>Improved Import and Export extension offers five scenarios for Configurable Product import. These scenarios can be selected in the </span><strong>Configurable Product Condition</strong><span> field of the Import Job settings. For more information on the scenarios read </span><strong>Custom logic for creation of configurable products</strong><span> chapter of this manual.</span><br>
+<a name="By the same attribute"></a></p>
+<h3><span>Create config product by the same attribute of simple products</span></h3>
+<p><span>This is the first scenario. It allows creating configurable products using the dedicated column for simple products, where the required configurable product SKU is specified.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/33_Conf_First_Gif.gif" alt="" class="aligncenter size-full wp-image-18086" width="784" height="450"></p>
+<p><span>As per the GIF image above you can see, that we have nine simple products rows 2-10. The service ‘group’ column for these products contains NEW – which is an SKU of the configurable product, these simples belong to.</span><br>
+<span>Let’s configure an Import job, to import these simple products, and assign them to the newly created configurable product. We will omit the general and other settings and focus solely on </span><strong>Custom logic for creation of configurable products</strong><span>.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/34_Conf_First_JobConf.png" alt="" class="aligncenter size-full wp-image-18087" width="1310" height="700" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/34_Conf_First_JobConf.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/34_Conf_First_JobConf-300x160.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/34_Conf_First_JobConf-768x410.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/34_Conf_First_JobConf-1024x547.png 1024w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/34_Conf_First_JobConf-280x150.png 280w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>Here we have:</span></p>
+<ul>
+<li><span>Enabled custom custom logic for creating configurable products;</span></li>
+<li><span>Decided that we want to create new Configurable Products. These products never existed at Magento 2 store, and in the Import Table, however have referenced simple products. You can disable this option, if you have a configurable product with the reference attribute in your import table, or at your product catalog;</span></li>
+<li><strong>Configurable Product Condition</strong><span> is set as per the chapter you are currently reading;</span></li>
+<li><span>In the</span> <strong>Attribute / column name on file</strong><span> we have specified ‘group’ as per table GIF above. As we use this column to tie simples to configurables. You can create any other column and name it the way you want. Just make sure, to put it into the </span><strong>Attribute / column name of file</strong><span> field, when importing the products.</span></li>
+<li><span>In the </span><strong>Product attributes for variations</strong><span> table we have specified attributes ‘color’ and ‘size’ as our simple products have these attributes for swatches. When creating configurable products on your own, – specify the attributes of your simple products.</span></li>
+</ul>
+<p><span>Now, we can run the job to import these nine simple products. When the import job is processed a new configurable product with these nine simple products assigned to it will be created in your product catalog.</span><br>
+<a name="By the part of the line"></a></p>
+<h3><span>Create configurable products by custom rules (part of a line before/after delimiter)</span></h3>
+<p><span>This is the second and third scenarios, that differ only in that of whether extension should start scan from the beginning or the end of the cell. It allows creating configurable products using the dedicated column for simple products, where the extension should look for similarities in the submitted value before the set delimiter.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/35_Conf_Second_Gif.gif" alt="" class="aligncenter size-full wp-image-18088" width="780" height="420"></p>
+<p><span>As per the GIF image above you can see, that we have nine simple products rows 2-10. The ‘sku’ column for these products contains similar product SKU, which start with NEW and then list product size and color, after a hyphen. In this case the hyphen is a delimiter, that separates one part, from another.</span></p>
+<p><span>Let’s configure an Import job, to import these simple products, and assign them to the newly created configurable product. We will omit the general and other settings and focus solely on </span><strong>Custom logic for creation of configurable products</strong><span>.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/36_Conf_Second_JobConf.png" alt="" class="aligncenter size-full wp-image-18089" width="1310" height="780" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/36_Conf_Second_JobConf.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/36_Conf_Second_JobConf-300x179.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/36_Conf_Second_JobConf-768x457.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/36_Conf_Second_JobConf-1024x610.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>Here we have:</span></p>
+<ul>
+<li><span>Enabled custom custom logic for creating configurable products;</span></li>
+<li><span>Decided that we want to create new Configurable Products. These products never existed at Magento 2 store, and in the Import Table, however have referenced simple products. You can disable this option, if you have a configurable product with the reference attribute in your import table, or at your product catalog;</span></li>
+<li><strong>Configurable Product Condition</strong><span> is set as per the chapter you are currently reading;</span></li>
+<li><span>In the</span> <strong>Attribute / column name on file</strong><span> we have specified ‘sku’ as per table GIF above. As we use this column to tie simples to configurables. In this column all listed simple products have the same SKU format – NEW-size-color, where ‘NEW’ is a common value, that will tie these products to configurable.</span><span><br>
+</span><span>You can use any other product attribute column. For example description, which you start or end with the name of a configurable product, these simples belong to, for example description that reads:</span><span><br>
+</span><span>This is a Shirt: size X, color Y.</span><span><br>
+</span><span>I this case, you can specify colon as a delimiter, and the extension will combine such products by the phrase “This is a Shirt”.</span></li>
+<li><span>In the </span><strong>Delimiter</strong><span> field we enter ‘-’ a hyphen. As it is the hyphen that separates common SKU value NEW from the rest of the SKU.</span></li>
+<li><span>In the </span><strong>Product attributes for variations</strong><span> table we have specified attributes ‘color’ and ‘size’ as our simple products have these attributes for swatches. When creating configurable products on your own, – specify the attributes of your simple products.</span></li>
+</ul>
+<p><span>Now, we can run the job to import these nine simple products. When the import job is processed a new configurable product with these nine simple products assigned to it will be created in your product catalog.</span><br>
+<a name="By the number of characters"></a></p>
+<h3><span>Create configurable products by custom rules (the number of characters from the beginning of the line)</span></h3>
+<p><span>This is the fourth and fifth scenarios, that differ only in that of whether extension should start scan from the beginning or the end of the cell. It allows creating configurable products using the dedicated column for simple products, where the extension should look for similarities in the submitted value before the set delimiter.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/37_Conf_Third_Gif.gif" alt="" class="aligncenter size-full wp-image-18090" width="780" height="420"></p>
+<p><span>As per the GIF image above you can see, that we have nine simple products rows 2-10. The ‘sku’ column for these products contains similar product SKU, which start with NEW and then list product size and color, after a hyphen. In this case only first three characters are similar in all nine products.</span></p>
+<p><span>Let’s configure an Import job, to import these simple products, and assign them to the newly created configurable product. We will omit the general and other settings and focus solely on </span><strong>Custom logic for creation of configurable products</strong><span>.</span></p>
+<p><img src="https://firebearstudio.com/blog/wp-content/uploads/2017/02/38_Conf_Third_JobConf.png" alt="" class="aligncenter size-full wp-image-18091" width="1310" height="780" srcset="https://firebearstudio.com/blog/wp-content/uploads/2017/02/38_Conf_Third_JobConf.png 1310w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/38_Conf_Third_JobConf-300x179.png 300w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/38_Conf_Third_JobConf-768x457.png 768w, https://firebearstudio.com/blog/wp-content/uploads/2017/02/38_Conf_Third_JobConf-1024x610.png 1024w" sizes="(max-width: 1310px) 100vw, 1310px"></p>
+<p><span>Here we have:</span></p>
+<ul>
+<li><span>Enabled custom custom logic for creating configurable products;</span></li>
+<li><span>Decided that we want to create new Configurable Products. These products never existed at Magento 2 store, and in the Import Table, however have referenced simple products. You can disable this option, if you have a configurable product with the reference attribute in your import table, or at your product catalog;</span></li>
+<li><strong>Configurable Product Condition</strong><span> is set as per the chapter you are currently reading;</span></li>
+<li><span>In the</span> <strong>Attribute / column name on file</strong><span> we have specified ‘sku’ as per table GIF above. As we use this column to tie simples to configurables. In this column all listed simple products have the same SKU format – NEW-size-color, where ‘NEW’ is first three characters, that will tie these products to configurable.</span><span><br>
+</span><span>You can use any other product attribute column. For example description, which you start or end with the name of a configurable product, these simples belong to, for example description that reads:</span><span><br>
+</span><span>This is a Shirt size X, color Y.</span><span><br>
+</span><span>I this case, you can specify ‘15’ in the Count Symbols option, as first 15 characters will look the same for all nine simple products.</span></li>
+<li><span>In the </span><strong>Count Symbols</strong><span> field we enter ‘3’ a hyphen. As it is only first three characters of the ‘sku’ column that are similar in all nine products.</span></li>
+<li><span>In the </span><strong>Product attributes for variations</strong><span> table we have specified attributes ‘color’ and ‘size’ as our simple products have these attributes for swatches. When creating configurable products on your own, – specify the attributes of your simple products.</span></li>
+</ul>
+<p><span>Now, we can run the job to import these nine simple products. When the import job is processed a new configurable product with these nine simple products assigned to it will be created in your product catalog.</span><br>
+<a name="Downloadable product import"></a></p>
+<h2><span>Import downloadable products in Magento 2</span></h2>
+<p><span>Files for downloadable products can be imported in two ways:</span></p>
+<ol>
+<li><span> Import files from remote URL for downloadable products – you should specify a full URL address of the file and make sure the the following directory exists and is writable: &nbsp;</span><strong>/pub/media/downloadable/links/files/</strong></li>
+<li><span> To import local files, upload your files to the directory you’ve chosen on the import page (input – </span><strong>Images File Directory</strong><span>).</span></li>
+</ol>
+<p><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://github.com/firebearstudio/magento2-import-export-sample-files/blob/9453aa602b502e99594680a31fbcb8d97400c258/Improved%20Import%20:%20Export%20-%20Sample%20Files/catalog_downloadable_products.csv" target="_blank"><b>Download CSV file example for import downloadable product</b></a></noindex><br>
+<a name="CSV file samples"></a></p>
+<h2><span>CSV file samples</span></h2>
+<p><span>You can download CSV file samples here:</span></p>
+<p><noindex><a rel="nofollow" onclick="ga('send', 'event', 'Click', this.href);" href="https://github.com/firebearstudio/magento2-import-export-sample-files" target="_blank"><b>Download CSV sample files for import to Magento 2</b></a></noindex><br>
+<a name="Upcoming features"></a></p>
+<h1><span>Upcoming features</span></h1>
+<p><span>Since we always try to improve our Improved Import Export extension following community and merchant needs, here are upcoming features which will be introduced soon:</span></p>
+<ul>
+<li><span>Advanced XML usage;</span></li>
+<li><span>Support for JSON;</span></li>
+<li><span>Import / export for all Magento 2 entities: shipping data, coupons, discounts, CMS pages, etc;</span></li>
+<li><span>Order import;</span></li>
+<li><span>Excel support;</span></li>
+<li><span>Performance improvements;</span></li>
+<li><span>New import/export presets;</span></li>
+<li><span>API connection for SAP, ERP, PIM, and CRM systems;</span></li>
+<li><span>Renewed email reporting; </span></li>
+<li><span>Integration with IceCat</span><b>;</b></li>
+<li><span>Import from SOAP / REST API;</span></li>
+<li><span>Mapping presets management;</span></li>
+<li><span>Multiple files and sources input for one job.</span></li>
+</ul>
+<p><span>After purchasing the extension, you will receive free upgrades during one year and get a 50% discount for the second year upgrades! Purchase the extension right now to use current features and get free updates with advanced functionality!</span></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong>For further information and consultation or to request individual features use&nbsp;<a href="https://firebearstudio.com/contacts" title="Contacts" target="_blank" rel="noopener">our contact form</a>!</strong></p>
+<h2 style="text-align: center;"><strong><a href="https://firebearstudio.com/the-improved-import.html" class="aff-link">Buy Improved Import Magento 2 Extension</a></strong></h2>
+</section>
+</div>
+<div class="ft-ptags"><strong>Post Tags:</strong><a href="https://firebearstudio.com/blog/tag/categories-import" rel="tag">categories import</a><a href="https://firebearstudio.com/blog/tag/csv" rel="tag">csv</a><a href="https://firebearstudio.com/blog/tag/customers-import" rel="tag">customers import</a><a href="https://firebearstudio.com/blog/tag/import" rel="tag">import</a><a href="https://firebearstudio.com/blog/tag/improved-import" rel="tag">Improved Import</a><a href="https://firebearstudio.com/blog/tag/improved-importexport" rel="tag">Improved Import/Export</a><a href="https://firebearstudio.com/blog/tag/magento-2-2" rel="tag">magento 2</a><a href="https://firebearstudio.com/blog/tag/magento-2-cron-job" rel="tag">Magento 2 cron job</a><a href="https://firebearstudio.com/blog/tag/magento-2-extensions" rel="tag">magento 2 extensions</a><a href="https://firebearstudio.com/blog/tag/magento-2-modules" rel="tag">magento 2 modules</a><a href="https://firebearstudio.com/blog/tag/magento-2-product-import" rel="tag">Magento 2 Product Import</a><a href="https://firebearstudio.com/blog/tag/product-import" rel="tag">product import</a></div>
+<div class="ft-breadcrumbs hidden"><div class="breadcrumbs" xmlns:v="http://rdf.data-vocabulary.org/#"> <span typeof="v:Breadcrumb"><a property="v:title" rel="v:url" href="https://firebearstudio.com/blog">Homepage</a></span> <span class="sep">»</span> <span typeof="v:Breadcrumb"><a rel="v:url" property="v:title" href="https://firebearstudio.com/blog/category/magento-2">Magento 2</a> </span> <span class="sep">»</span> <span typeof="v:Breadcrumb"><span property="v:title" class="current">Improved Import / Export Magento 2 Extension Manual</span></span></div></div>
+<div class="ft-boxcm"><div id="disqus_thread"><iframe id="dsq-app5739" name="dsq-app5739" allowtransparency="true" frameborder="0" scrolling="no" tabindex="0" title="Disqus" width="100%" src="https://disqus.com/embed/comments/?base=default&amp;f=firebearstudio&amp;t_u=https%3A%2F%2Ffirebearstudio.com%2Fblog%2Fimproved-import-magento-2-extension-manual.html&amp;t_d=Improved%20Import%20%2F%20Export%20Magento%202%20Extension%20Manual&amp;t_t=Improved%20Import%20%2F%20Export%20Magento%202%20Extension%20Manual&amp;s_o=default#version=3e91f895da97667a42583677a655c093" style="width: 1px !important; min-width: 100% !important; border: none !important; overflow: hidden !important; height: 3957px !important;" horizontalscrolling="no" verticalscrolling="no"></iframe></div>
+<script type="text/rocketscript" data-rocketoptimized="true">
+    /* * * CONFIGURATION VARIABLES * * */
+    var disqus_shortname = 'firebearstudio';
+    
+    /* * * DON'T EDIT BELOW THIS LINE * * */
+    (function() {
+        var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
+        dsq.src = '//' + disqus_shortname + '.disqus.com/embed.js';
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+    })();
+</script>
+<noscript>Please enable JavaScript to view the &lt;a href="https://disqus.com/?ref_noscript" rel="nofollow"&gt;comments powered by Disqus.&lt;/a&gt;</noscript></div>
+<div class="ft-pnav">
+<span class="nav-previous"><a href="https://firebearstudio.com/blog/magento-2-multi-warehouse-extensions-comparison-amasty-boost-my-shop-wyomind-magestore.html" rel="prev">← Previous Post</a></span>
+<span class="nav-next"><a href="https://firebearstudio.com/blog/amasty-one-step-checkout-magento-2-extension.html" rel="next">Next Post →</a></span>
+</div>
+</div>
